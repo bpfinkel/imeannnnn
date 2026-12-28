@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Public+Sans:ital,wght@0,400;0,600;0,800;1,400&display=swap');
+:root{--bg:#f3e7cf;--surface:#fff8e9;--surface2:#eadfc6;--text:#241a10;--dim:#7a6750;--border:#d8c49c;--accent:#b3271e;--on-accent:#fff8e9;--amber:#c47f0a;--marquee:#241a10;--marquee-text:#f5ead6;--radius:10px;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#14100e;--surface:#211914;--surface2:#2b2019;--text:#f5ead6;--dim:#b3a08a;--border:#453526;--accent:#e0453a;--amber:#f2b33d;--marquee:#0d0a08}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:'Public Sans',system-ui,sans-serif}
+.font-display{font-family:'Bebas Neue','Arial Narrow',sans-serif;letter-spacing:.04em;font-weight:400}
+.bulbs{height:14px;background-image:radial-gradient(circle,var(--amber) 3.5px,transparent 4.5px);background-size:26px 14px;background-repeat:repeat-x;background-position:center}
+.ticket{background:var(--surface);border:1.5px solid var(--border);border-radius:var(--radius);padding:20px}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.25em;text-transform:uppercase;color:var(--accent)}
+button,select,input,textarea{font:inherit;min-height:2.25rem}
+input,textarea,select{background:var(--bg);border:1.5px solid var(--border);border-radius:8px;padding:10px 12px;color:var(--text);width:100%}
+.pill{border:1.5px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:6px 12px;font-weight:600;cursor:pointer}
+.pill.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.badge{display:inline-block;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:2px 8px;border-radius:999px;background:var(--surface2)}
+.badge.award{border:1.5px solid var(--amber);color:var(--amber);background:transparent}
+.badge.must{background:var(--accent);color:var(--on-accent)}
+.badge.plane{background:var(--amber);color:#000}
+.bar{height:12px;border-radius:999px;background:var(--surface2);overflow:hidden}.bar>i{display:block;height:100%;background:var(--amber)}
+details>summary{cursor:pointer;list-style:none}details>summary::-webkit-details-marker{display:none}
+.chev{display:inline-block;color:var(--accent);transition:transform .15s}details[open] .chev{transform:rotate(90deg)}
+.row{display:flex;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px dashed var(--border)}
+.seen{opacity:.6;text-decoration:line-through;text-decoration-color:var(--amber)}
+a{color:inherit}

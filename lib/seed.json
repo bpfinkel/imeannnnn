@@ -1,0 +1,4187 @@
+{
+ "generated_from": "Muse Space movies-i-should-see-in-2027 listmovies, Dec 28 2026",
+ "checklist": [
+  {
+   "id": "7bd4d95e-a250-51e5-8502-240652f2f08e",
+   "title": "City Lights",
+   "year": 1931,
+   "imdb_rank": 57,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "9aead4f2-f8ef-5d06-a4a3-b110dbc72732",
+   "title": "Modern Times",
+   "year": 1936,
+   "imdb_rank": 53,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "e55a7e49-8a8d-5bf7-b349-2c25d0d37be3",
+   "title": "The Great Dictator",
+   "year": 1940,
+   "imdb_rank": 68,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "123fef5a-6f10-5b07-b0db-c4996faf494e",
+   "title": "Casablanca",
+   "year": 1942,
+   "imdb_rank": 47,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "b4b1771a-4f0f-5df0-b4e8-2e7a1d7c4847",
+   "title": "It's a Wonderful Life",
+   "year": 1946,
+   "imdb_rank": 21,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "ceff3598-a270-5090-a54b-b7d08f5e94d2",
+   "title": "Sunset Blvd.",
+   "year": 1950,
+   "imdb_rank": 65,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "c2446adc-4c89-569d-a019-cc6eee92f360",
+   "title": "Ikiru",
+   "year": 1952,
+   "imdb_rank": 98,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "eff79b63-4870-5d26-8ae0-f3ec1c867f33",
+   "title": "Singin' in the Rain",
+   "year": 1952,
+   "imdb_rank": 89,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "fd3c34c2-81ea-550f-a069-8363e72695e4",
+   "title": "Rear Window",
+   "year": 1954,
+   "imdb_rank": 52,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "97e407f9-ebab-54b6-bc26-5f4aa1102783",
+   "title": "Seven Samurai",
+   "year": 1954,
+   "imdb_rank": 24,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "8cea49a1-d882-5e8d-9751-e9db12a6acc1",
+   "title": "12 Angry Men",
+   "year": 1957,
+   "imdb_rank": 6,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "d05eee2e-5ff6-59e1-8117-937be181f9cc",
+   "title": "Paths of Glory",
+   "year": 1957,
+   "imdb_rank": 66,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "86ba7a5d-f930-53ba-be85-970bd589405b",
+   "title": "Witness for the Prosecution",
+   "year": 1957,
+   "imdb_rank": 64,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "4826bd51-efd8-5574-9a6e-6aa5db7c4332",
+   "title": "Psycho",
+   "year": 1960,
+   "imdb_rank": 39,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "d1ddfac7-c2f2-5c7d-8c60-487faa380174",
+   "title": "Harakiri",
+   "year": 1962,
+   "imdb_rank": 37,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "412446ba-a47e-5e95-9a2b-6406ef536bb7",
+   "title": "High and Low",
+   "year": 1963,
+   "imdb_rank": 70,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "fc78fe2a-317d-58c7-8b28-9f2cf3068344",
+   "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+   "year": 1964,
+   "imdb_rank": 86,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "7529dfd5-f840-546a-8e7e-e16f96d1a519",
+   "title": "The Good, the Bad and the Ugly",
+   "year": 1966,
+   "imdb_rank": 11,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "6b462c53-3809-5fa5-bdf0-6aa39e34fcba",
+   "title": "The Graduate",
+   "year": 1967,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "b0fff39d-1095-518d-94bd-f5d19c74dcd2",
+   "title": "Once Upon a Time in the West",
+   "year": 1968,
+   "imdb_rank": 54,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "feb38239-de45-5864-ab00-9466681dd6ab",
+   "title": "The Godfather",
+   "year": 1972,
+   "imdb_rank": 2,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "c2866506-e0f0-5164-8904-c173b5e047d3",
+   "title": "The Godfather: Part II",
+   "year": 1974,
+   "imdb_rank": 4,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "5eb96720-fa1d-5442-911e-d7ee36982c28",
+   "title": "One Flew Over the Cuckoo's Nest",
+   "year": 1975,
+   "imdb_rank": 19,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "fa286853-a111-5965-847b-4b80a369c517",
+   "title": "Star Wars",
+   "year": 1977,
+   "imdb_rank": 30,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "a37d5b55-ddd1-560e-8af3-35452abc631f",
+   "title": "Alien",
+   "year": 1979,
+   "imdb_rank": 51,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "2e8d1834-6ac3-5dc6-844f-916ddd2fd280",
+   "title": "Apocalypse Now",
+   "year": 1979,
+   "imdb_rank": 56,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "42007cc7-d448-5f3e-b0de-a26f5882d644",
+   "title": "Airplane!",
+   "year": 1980,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "874d296b-298f-5ccf-810c-44ef283a2ba0",
+   "title": "Caddyshack",
+   "year": 1980,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "624a64fb-82bf-51d9-b963-ef97d3d57c7e",
+   "title": "Coal Miner's Daughter",
+   "year": 1980,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "82f0b86a-a384-573c-94ae-c8a855e63f88",
+   "title": "Ordinary People",
+   "year": 1980,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "223f49d8-dfbc-5253-a878-7c04579df88e",
+   "title": "Star Wars: Episode V - The Empire Strikes Back",
+   "year": 1980,
+   "imdb_rank": 15,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "7c68a1a4-c67e-5c02-885d-7fce91072d5e",
+   "title": "The Shining",
+   "year": 1980,
+   "imdb_rank": 69,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "c20928d8-9296-53cb-a38c-c70587f5c64c",
+   "title": "Arthur",
+   "year": 1981,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "53190536-2686-579a-bca2-cc1319e46a9e",
+   "title": "Chariots of Fire",
+   "year": 1981,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture"
+   ],
+   "seen": false
+  },
+  {
+   "id": "6040cd3a-02a8-5f97-bc93-9c5c3cb29eea",
+   "title": "Das Boot",
+   "year": 1981,
+   "imdb_rank": 83,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "32f8adfe-315f-5673-81b4-cc8e1a696c09",
+   "title": "On Golden Pond",
+   "year": 1981,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "ec2b1208-6f85-5d50-abd4-c0d62757036e",
+   "title": "Raiders of the Lost Ark",
+   "year": 1981,
+   "imdb_rank": 61,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "a23e0550-ef6e-5bda-9b4a-2e6e5f965e95",
+   "title": "E.T. the Extra-Terrestrial",
+   "year": 1982,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": true
+  },
+  {
+   "id": "119477e7-08e6-5b58-bd45-4757c0426392",
+   "title": "Fast Times at Ridgemont High",
+   "year": 1982,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "21c71abc-9cfa-5fb6-a8b7-24f5ebe0948c",
+   "title": "Gandhi",
+   "year": 1982,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture"
+   ],
+   "seen": false
+  },
+  {
+   "id": "4514798c-4f45-53fa-b0f3-b67ceb661452",
+   "title": "Tootsie",
+   "year": 1982,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "e626afba-6a1f-5bba-b8b7-31951e1c615f",
+   "title": "A Christmas Story",
+   "year": 1983,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "ae27e1f7-a561-55f9-9c64-2b0595b3a598",
+   "title": "National Lampoon's Vacation",
+   "year": 1983,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "81b11de4-89da-512b-a213-8bedba857d94",
+   "title": "Scarface",
+   "year": 1983,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "bd426c31-78be-55c9-b638-01a55d730e0b",
+   "title": "Star Wars: Episode VI - Return of the Jedi",
+   "year": 1983,
+   "imdb_rank": 94,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "3f0fdd75-ddae-53f6-b956-91052ad34d93",
+   "title": "Terms of Endearment",
+   "year": 1983,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "b215eee1-0fc5-508c-abd3-09967b5617c9",
+   "title": "Yentl",
+   "year": 1983,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "49e0c4fd-0f30-5da0-9551-4cc53332fb03",
+   "title": "Amadeus",
+   "year": 1984,
+   "imdb_rank": 78,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "226637df-0488-5a7d-b5a0-3514e5274597",
+   "title": "Beverly Hills Cop",
+   "year": 1984,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "62ab943a-a681-50aa-9bcd-04cab316be4e",
+   "title": "Ghostbusters",
+   "year": 1984,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "35a57e47-3607-50dd-add2-c7534ea3e2a9",
+   "title": "Once Upon a Time in America",
+   "year": 1984,
+   "imdb_rank": 90,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "490245c8-36eb-5d3e-848b-f948c2da0ac8",
+   "title": "Romancing the Stone",
+   "year": 1984,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "26fd461a-4e50-5a81-bccb-5adb3caa77be",
+   "title": "Sixteen Candles",
+   "year": 1984,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "d6cb4b59-3743-529e-89d9-a7a0709dff73",
+   "title": "The Karate Kid",
+   "year": 1984,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "bee93e61-b720-51d9-90eb-ed49ec30e8bb",
+   "title": "The Terminator",
+   "year": 1984,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "11eda9ca-bfd9-537e-b817-f347703016ea",
+   "title": "This Is Spinal Tap",
+   "year": 1984,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "2a8f07d2-fb5b-53a5-a508-be96fcdbb0cc",
+   "title": "Back to the Future",
+   "year": 1985,
+   "imdb_rank": 29,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "9c214fe5-9669-550d-a512-8f0e17d8a9b6",
+   "title": "Come and See",
+   "year": 1985,
+   "imdb_rank": 96,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "0b260484-5382-5214-acae-5454d9fc0286",
+   "title": "Out of Africa",
+   "year": 1985,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "648eb5c7-03c6-529a-ab39-fee34c310bb9",
+   "title": "Prizzi's Honor",
+   "year": 1985,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "ad376372-786e-5cd6-b553-f570b6d7d3f8",
+   "title": "The Breakfast Club",
+   "year": 1985,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "e671c072-5753-5a3a-9b65-0a859e150f93",
+   "title": "The Goonies",
+   "year": 1985,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "0c5691ae-6b65-578c-9d88-ea55b73e1789",
+   "title": "Aliens",
+   "year": 1986,
+   "imdb_rank": 71,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "1be4d422-3b9c-5d18-be82-1afa3bc2d483",
+   "title": "Ferris Bueller's Day Off",
+   "year": 1986,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "e38a357d-b10f-5925-ab56-9da3c623fbf4",
+   "title": "Hannah and Her Sisters",
+   "year": 1986,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "fd8c0428-c578-5598-8a71-6ac1a2dc4219",
+   "title": "Platoon",
+   "year": 1986,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "8dfb4d15-7899-5c9a-bb4b-b4aa1ee78ef8",
+   "title": "Stand by Me",
+   "year": 1986,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "78a3f50b-fa3e-5a9d-95c6-07ed27f94503",
+   "title": "Top Gun",
+   "year": 1986,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "2c1c7808-c634-5ab5-877b-2a51b5837a48",
+   "title": "Dirty Dancing",
+   "year": 1987,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "a7e886d5-9e4f-570d-b100-f4e905668092",
+   "title": "Hope and Glory",
+   "year": 1987,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "d77ef513-927c-5406-a2ed-ff8f4248fdf9",
+   "title": "Planes, Trains and Automobiles",
+   "year": 1987,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "10bbb39d-2d0f-522b-bc1e-5f858740afd4",
+   "title": "The Last Emperor",
+   "year": 1987,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "b7979076-32b9-5e7e-ae23-9e81a998f5df",
+   "title": "The Princess Bride",
+   "year": 1987,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "90a84e1a-d0c6-5701-ad6c-b4802cad310b",
+   "title": "Beetlejuice",
+   "year": 1988,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "f25b5ec1-5417-52fa-b66b-dd43e6bf79d8",
+   "title": "Big",
+   "year": 1988,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "fc3c7c67-3a9d-50c8-b7be-43a26692ddcb",
+   "title": "Cinema Paradiso",
+   "year": 1988,
+   "imdb_rank": 45,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "6d47141f-ea37-5b82-91a0-1638fa380f35",
+   "title": "Coming to America",
+   "year": 1988,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "e9dc6c42-dc33-5c06-85bc-d2c6276255a7",
+   "title": "Die Hard",
+   "year": 1988,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "c4b85606-266e-5dd1-847e-ac46aee53eab",
+   "title": "Grave of the Fireflies",
+   "year": 1988,
+   "imdb_rank": 36,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "785cf10c-fe0d-5f65-a2e6-4869d39faa0f",
+   "title": "Heathers",
+   "year": 1988,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "0587dc53-de6f-538e-8268-026bba0dd6d2",
+   "title": "Rain Man",
+   "year": 1988,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "52b89bd3-18c3-55b0-b4e9-933f8a17b186",
+   "title": "Working Girl",
+   "year": 1988,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "d29012b3-013e-58de-a85e-a98b04a93a9a",
+   "title": "Batman",
+   "year": 1989,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "0b04e753-0678-5624-ba6c-e2270e4106a9",
+   "title": "Born on the Fourth of July",
+   "year": 1989,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "cdb0a0ae-2a06-54dc-9bf1-06c2d1d35388",
+   "title": "Driving Miss Daisy",
+   "year": 1989,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "930fa220-2175-5d25-af2c-5e7b01475f73",
+   "title": "Field of Dreams",
+   "year": 1989,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "c89bf182-463d-58ea-922a-4202dea9c6ec",
+   "title": "Say Anything...",
+   "year": 1989,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "c4f05b8d-b8c2-5632-b38a-3d3f8d766313",
+   "title": "When Harry Met Sally...",
+   "year": 1989,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "eb20fee1-0e9c-5375-9bbf-5a30fdb947d2",
+   "title": "Dances with Wolves",
+   "year": 1990,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "c6b8d64f-f99e-5648-96cc-8a8c9dbf1eb0",
+   "title": "Ghost",
+   "year": 1990,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "a938ce1b-ed53-5f19-8155-b1fd06f50b03",
+   "title": "Goodfellas",
+   "year": 1990,
+   "imdb_rank": 18,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "7a8e882d-583a-57f0-b7d4-945c9611c1aa",
+   "title": "Green Card",
+   "year": 1990,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "c0210512-c446-57c7-ab33-57f6381a7204",
+   "title": "Home Alone",
+   "year": 1990,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "d171d8aa-5170-5a94-9ab7-9a8c994d0c18",
+   "title": "Pretty Woman",
+   "year": 1990,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "38b6a7c4-1232-58ab-b25e-3ee3106e0b15",
+   "title": "Beauty and the Beast",
+   "year": 1991,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "6e1e0ed0-d8bd-5f66-84d6-51120b5ad38a",
+   "title": "Bugsy",
+   "year": 1991,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "cc3a8855-b979-5ac1-8d5d-9cde55830095",
+   "title": "Terminator 2: Judgment Day",
+   "year": 1991,
+   "imdb_rank": 28,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "87085426-be72-5694-a047-2fbec57360de",
+   "title": "The Silence of the Lambs",
+   "year": 1991,
+   "imdb_rank": 22,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [
+    "Oscar Best Picture"
+   ],
+   "seen": false
+  },
+  {
+   "id": "4df13100-e311-5c47-81bc-085013cf5980",
+   "title": "Thelma & Louise",
+   "year": 1991,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "998aafc4-31ec-50ed-a037-bcd3c69c15e5",
+   "title": "A Few Good Men",
+   "year": 1992,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "e80076ea-bef1-5707-aee9-eba3f19fbf43",
+   "title": "Aladdin",
+   "year": 1992,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "e6448bec-74d3-5e5b-8f20-0573f6cd5c06",
+   "title": "My Cousin Vinny",
+   "year": 1992,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "1d34ad7f-5e19-5251-9f67-ab46d5ca9ccb",
+   "title": "Scent of a Woman",
+   "year": 1992,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "b81468ab-92f2-5afc-b444-017b654f31af",
+   "title": "The Player",
+   "year": 1992,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "cff930d1-ad13-5e00-a192-eec6db298870",
+   "title": "Unforgiven",
+   "year": 1992,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture"
+   ],
+   "seen": false
+  },
+  {
+   "id": "9bc552d8-be6d-545d-a7b4-c414ddf0f599",
+   "title": "Wayne's World",
+   "year": 1992,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "c7a4f720-ca97-52ef-a652-e0c1365c118d",
+   "title": "Dazed and Confused",
+   "year": 1993,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "ca5888aa-55d8-55da-93c1-f16c90f488ff",
+   "title": "Groundhog Day",
+   "year": 1993,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "782aa1a1-cb07-57b3-999e-00b89e694e53",
+   "title": "Jurassic Park",
+   "year": 1993,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "0c85e428-f14d-54bd-a318-4324b125e145",
+   "title": "Mrs. Doubtfire",
+   "year": 1993,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": true
+  },
+  {
+   "id": "7eec64e5-7397-51d8-a068-11b318fe70a9",
+   "title": "Schindler's List",
+   "year": 1993,
+   "imdb_rank": 7,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "fec77083-00e5-5277-82f4-384275c4daa4",
+   "title": "Dumb and Dumber",
+   "year": 1994,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "5b8d3979-60d0-5f45-b180-1be5d8eb6f4d",
+   "title": "Forrest Gump",
+   "year": 1994,
+   "imdb_rank": 12,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": true
+  },
+  {
+   "id": "a75d0b1e-5336-5ef3-8b16-3777cc1aa1bd",
+   "title": "L\u00e9on: The Professional",
+   "year": 1994,
+   "imdb_rank": 46,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "b19f1be8-7c5b-5e0b-bb5d-914174dce9a9",
+   "title": "Pulp Fiction",
+   "year": 1994,
+   "imdb_rank": 9,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "557a1b7b-c631-5f43-96e7-15951e9809bf",
+   "title": "Speed",
+   "year": 1994,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "db0dbf47-a467-584f-84c7-136370e2c2dd",
+   "title": "The Lion King",
+   "year": 1994,
+   "imdb_rank": 38,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": true
+  },
+  {
+   "id": "97aa2a2e-2b41-5e8f-a5d8-f92e603321be",
+   "title": "The Shawshank Redemption",
+   "year": 1994,
+   "imdb_rank": 1,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "13a8bd31-3354-5c7e-a874-b6a25154fe15",
+   "title": "Apollo 13",
+   "year": 1995,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "1f1d4e0e-1059-5fa9-993d-9903709bdfc0",
+   "title": "Babe",
+   "year": 1995,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "776df753-999e-5c59-a429-0a2a01af6db0",
+   "title": "Braveheart",
+   "year": 1995,
+   "imdb_rank": 82,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [
+    "Oscar Best Picture"
+   ],
+   "seen": true
+  },
+  {
+   "id": "2bf70a1a-eece-59d0-834c-f340332eb6aa",
+   "title": "Clueless",
+   "year": 1995,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "119cdcd7-8dfb-5b5f-b14e-0bde52d5ccd3",
+   "title": "GoldenEye",
+   "year": 1995,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "9b02099c-d29f-5130-b411-9849d66e9542",
+   "title": "Heat",
+   "year": 1995,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "48e65dec-0ba5-505e-83bf-ccdea6a602d0",
+   "title": "Se7en",
+   "year": 1995,
+   "imdb_rank": 20,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "ad63ebe0-4eeb-5718-bf2f-dd83e1fbbe30",
+   "title": "Sense and Sensibility",
+   "year": 1995,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "a42adf56-1d79-537e-8a9b-8bfd89f1c662",
+   "title": "The Usual Suspects",
+   "year": 1995,
+   "imdb_rank": 49,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "16d259fd-1f58-5601-8620-fcacc179c2d2",
+   "title": "Toy Story",
+   "year": 1995,
+   "imdb_rank": 76,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "95627657-261d-50c5-878a-8450f9246ab9",
+   "title": "Evita",
+   "year": 1996,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "d9a4fafc-4393-5d8f-8c2b-ac4a4c5d2f2a",
+   "title": "Fargo",
+   "year": 1996,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "45e9299d-c7bb-5c9e-b307-8458f05e3dac",
+   "title": "Jerry Maguire",
+   "year": 1996,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "681221a5-fbd4-50b9-921e-2999fb25b2b3",
+   "title": "Scream",
+   "year": 1996,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "6c8d9431-e00b-5c7f-bce3-a688fdcf4655",
+   "title": "The English Patient",
+   "year": 1996,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "f588e55d-34e3-5e98-94d4-0537f652b74e",
+   "title": "As Good as It Gets",
+   "year": 1997,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "45d7cb55-8df0-5005-b536-ad145c4f8514",
+   "title": "Austin Powers: International Man of Mystery",
+   "year": 1997,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "fd5a261c-0a83-5dbe-8c11-877d10ca35da",
+   "title": "Good Will Hunting",
+   "year": 1997,
+   "imdb_rank": 73,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "59567cea-12d8-5bfa-9fab-e1cdc4dca754",
+   "title": "Life Is Beautiful",
+   "year": 1997,
+   "imdb_rank": 27,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "2e1599d9-b168-5162-8749-2b569d2a040e",
+   "title": "Men in Black",
+   "year": 1997,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "c0408d96-a074-5f4f-b5cd-fb5b42c61e5c",
+   "title": "Princess Mononoke",
+   "year": 1997,
+   "imdb_rank": 84,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "1c4eb3b3-74e0-5605-ab75-b94603f17c3f",
+   "title": "Titanic",
+   "year": 1997,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": true
+  },
+  {
+   "id": "a11a5831-4cd3-5d2b-93ea-2103b6c68ddc",
+   "title": "American History X",
+   "year": 1998,
+   "imdb_rank": 43,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "58141832-4a42-5161-89ed-f673537568c8",
+   "title": "Saving Private Ryan",
+   "year": 1998,
+   "imdb_rank": 23,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": true
+  },
+  {
+   "id": "2da08ce4-c251-5db2-b83f-731e008e2eef",
+   "title": "Shakespeare in Love",
+   "year": 1998,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": true
+  },
+  {
+   "id": "c6f72584-3677-595b-a55d-baf35e28f1f7",
+   "title": "The Big Lebowski",
+   "year": 1998,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "1862b6e3-1dc7-59e8-aa88-75464421b5a1",
+   "title": "The Truman Show",
+   "year": 1998,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "765f5904-8fb4-55a8-b319-81474fd04a72",
+   "title": "There's Something About Mary",
+   "year": 1998,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "afce17c1-06cb-5beb-9cba-ac6941ed71f7",
+   "title": "American Beauty",
+   "year": 1999,
+   "imdb_rank": 87,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": true
+  },
+  {
+   "id": "47099756-78f6-5146-92f1-7c3950d80930",
+   "title": "American Pie",
+   "year": 1999,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "7378254e-1773-5fa0-ad09-233d74b23699",
+   "title": "Fight Club",
+   "year": 1999,
+   "imdb_rank": 14,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "ae8328b7-a004-5c60-a7c7-31777e465e29",
+   "title": "Office Space",
+   "year": 1999,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "12efc030-afd9-5a31-b6d3-9f66c1f3e467",
+   "title": "The Green Mile",
+   "year": 1999,
+   "imdb_rank": 25,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "e094dee6-3cd7-5ae4-a310-bfd617ff01a5",
+   "title": "The Matrix",
+   "year": 1999,
+   "imdb_rank": 16,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "d373eb29-fd9e-534e-93ba-15f96d3a2c15",
+   "title": "The Sixth Sense",
+   "year": 1999,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "4b51350f-a1c5-507f-afed-04e4cd01086c",
+   "title": "Toy Story 2",
+   "year": 1999,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": true
+  },
+  {
+   "id": "1c5b808e-57d2-5ae5-b1b8-a8f130cb17e5",
+   "title": "Almost Famous",
+   "year": 2000,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": true
+  },
+  {
+   "id": "291bfcd2-c664-55e2-a59f-eb60b4758dfb",
+   "title": "Gladiator",
+   "year": 2000,
+   "imdb_rank": 31,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": true
+  },
+  {
+   "id": "8a5e1ebd-3623-5115-93b4-31aae033d121",
+   "title": "Meet the Parents",
+   "year": 2000,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "7d8d1b8d-f73d-5fd4-bc46-54d665d47d20",
+   "title": "Memento",
+   "year": 2000,
+   "imdb_rank": 59,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "14a1493e-fe3c-5041-b940-77d9318dca88",
+   "title": "Requiem for a Dream",
+   "year": 2000,
+   "imdb_rank": 97,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "9c443373-57bd-5ecc-aebd-a22a99195c6d",
+   "title": "A Beautiful Mind",
+   "year": 2001,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": true
+  },
+  {
+   "id": "17ebf73e-f12f-5d02-9b3d-f700bac7c220",
+   "title": "Moulin Rouge!",
+   "year": 2001,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "ca48e7c3-e38f-5895-b991-a383ada5024e",
+   "title": "Ocean's Eleven",
+   "year": 2001,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "24c3aaae-c36c-5555-9f65-b0f380eaa39c",
+   "title": "Shrek",
+   "year": 2001,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "c7a494b0-0201-58a0-aabd-f861954becdc",
+   "title": "Spirited Away",
+   "year": 2001,
+   "imdb_rank": 32,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "a9db2a4f-c504-55f3-b1bb-91c0d5835de7",
+   "title": "The Lord of the Rings: The Fellowship of the Ring",
+   "year": 2001,
+   "imdb_rank": 8,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "c98c086a-4232-5f75-a9a7-5ecdff8b2731",
+   "title": "Zoolander",
+   "year": 2001,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "ee67a829-b400-5118-9421-6f00aa18865b",
+   "title": "Catch Me If You Can",
+   "year": 2002,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "373b1387-ec17-508f-9669-4decc3d9063b",
+   "title": "Chicago",
+   "year": 2002,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "387498b7-5c67-59de-9196-1decde03acb6",
+   "title": "City of God",
+   "year": 2002,
+   "imdb_rank": 26,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "736e3c8d-c2c2-5148-ba0a-803262865b2b",
+   "title": "Spider-Man",
+   "year": 2002,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "5a923269-2949-5299-b60a-fc15ab44b648",
+   "title": "The Hours",
+   "year": 2002,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "a1f851c3-e20c-57fa-9d1e-d8963a858b98",
+   "title": "The Lord of the Rings: The Two Towers",
+   "year": 2002,
+   "imdb_rank": 10,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "bb4c5b93-e9f7-5159-a1e5-9abfb7309444",
+   "title": "The Pianist",
+   "year": 2002,
+   "imdb_rank": 33,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "b2eef08b-8078-5e73-934d-633c67c8a16b",
+   "title": "Elf",
+   "year": 2003,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "7c705a70-3ce0-5076-8803-8122bbac56c9",
+   "title": "Finding Nemo",
+   "year": 2003,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "3da2530d-83df-5978-a00d-cf8d7965cdf6",
+   "title": "Lost in Translation",
+   "year": 2003,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "47636f87-6641-57ce-b40a-d1bee80b4edc",
+   "title": "Old School",
+   "year": 2003,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "b2b29486-3d7b-56d8-af62-515bc564385e",
+   "title": "Oldboy",
+   "year": 2003,
+   "imdb_rank": 85,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "24c75bed-2716-55e0-abaa-d8e8703b336c",
+   "title": "The Lord of the Rings: The Return of the King",
+   "year": 2003,
+   "imdb_rank": 5,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "278ec1a9-35c4-5d2d-81b5-27e595d5cf55",
+   "title": "Anchorman: The Legend of Ron Burgundy",
+   "year": 2004,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "c056a61b-a2eb-5828-95a5-a6833b6116e6",
+   "title": "Dodgeball: A True Underdog Story",
+   "year": 2004,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "a6b7dd99-630d-56ee-9522-6f406bd34fc1",
+   "title": "Eternal Sunshine of the Spotless Mind",
+   "year": 2004,
+   "imdb_rank": 100,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "f294bd15-1dd7-57f3-b304-164f12a0ebe3",
+   "title": "Mean Girls",
+   "year": 2004,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "fe62a5dd-f95a-5a3c-bbbf-0cb68e6266d5",
+   "title": "Million Dollar Baby",
+   "year": 2004,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture"
+   ],
+   "seen": false
+  },
+  {
+   "id": "ef67ad9c-cefb-54e0-9dba-90b6fda9202e",
+   "title": "Napoleon Dynamite",
+   "year": 2004,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "35224df1-0985-5a2b-b1e7-ac36766e1350",
+   "title": "Sideways",
+   "year": 2004,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": true
+  },
+  {
+   "id": "6d48ae02-3f5c-58ac-ba23-2dfaa4649280",
+   "title": "The Aviator",
+   "year": 2004,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": true
+  },
+  {
+   "id": "b1df47b6-591b-52ff-90ea-7fa436bd227d",
+   "title": "Brokeback Mountain",
+   "year": 2005,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "a52f3909-2725-5bbd-bfa8-8c62bda851ce",
+   "title": "Crash",
+   "year": 2005,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture"
+   ],
+   "seen": true
+  },
+  {
+   "id": "24d8cacb-7abe-52d6-bf0c-18154e889e8c",
+   "title": "The 40-Year-Old Virgin",
+   "year": 2005,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "53a20ecb-f446-5a96-910a-4ca4893dee32",
+   "title": "Walk the Line",
+   "year": 2005,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": true
+  },
+  {
+   "id": "8734b610-1f0f-51c1-8d38-f42c1326dffc",
+   "title": "Wedding Crashers",
+   "year": 2005,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "4e3ee085-166b-5bc5-ae36-ec423297c18a",
+   "title": "Babel",
+   "year": 2006,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "f0939e77-9904-5ee5-9a7c-37d8191155df",
+   "title": "Borat",
+   "year": 2006,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "7b2aff02-8bc3-564b-a19b-59cb01fd9636",
+   "title": "Casino Royale",
+   "year": 2006,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "ea07d375-d479-505e-a062-3279f5276dc9",
+   "title": "Dreamgirls",
+   "year": 2006,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "01f8186c-adf8-5469-b7dd-aaa0e6f72139",
+   "title": "Kill Bill: The Whole Bloody Affair",
+   "year": 2006,
+   "imdb_rank": 34,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "42e64c11-245f-5d94-81fa-c754d6c8e491",
+   "title": "The Departed",
+   "year": 2006,
+   "imdb_rank": 40,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [
+    "Oscar Best Picture"
+   ],
+   "seen": true
+  },
+  {
+   "id": "fd242bc3-e1ba-5c92-b93f-5bbbbb2fdac8",
+   "title": "The Lives of Others",
+   "year": 2006,
+   "imdb_rank": 63,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "c5484583-4275-5d45-8416-ec96c4d00587",
+   "title": "The Prestige",
+   "year": 2006,
+   "imdb_rank": 42,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "25188682-d32c-520e-beb3-48bcf2d859fb",
+   "title": "Atonement",
+   "year": 2007,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "612f1ae3-1dcf-521e-aa1d-64bf63a1376a",
+   "title": "Juno",
+   "year": 2007,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "9737f06d-9f65-585b-9bbe-46fa644b7e2e",
+   "title": "No Country for Old Men",
+   "year": 2007,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture"
+   ],
+   "seen": true
+  },
+  {
+   "id": "0e8e50fa-0135-5709-8639-ed73a666a707",
+   "title": "Superbad",
+   "year": 2007,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "955b541e-3a54-5952-833d-b869f5bd8285",
+   "title": "Sweeney Todd: The Demon Barber of Fleet Street",
+   "year": 2007,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "72d14b8f-aa57-577f-ae60-e4e868317001",
+   "title": "Slumdog Millionaire",
+   "year": 2008,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": true
+  },
+  {
+   "id": "44990f06-8427-5130-b53d-2a9abc6506a0",
+   "title": "Step Brothers",
+   "year": 2008,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "f93a4a84-bdc5-585e-bf53-7b10565e51c5",
+   "title": "The Dark Knight",
+   "year": 2008,
+   "imdb_rank": 3,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "2e7123d8-bdf2-5d55-a43a-25685915cfaf",
+   "title": "Vicky Cristina Barcelona",
+   "year": 2008,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "07729b13-623f-58d7-9ead-de7c2daaf377",
+   "title": "WALL\u00b7E",
+   "year": 2008,
+   "imdb_rank": 55,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "4025edf7-b1de-5262-aaea-f1767acc3091",
+   "title": "3 Idiots",
+   "year": 2009,
+   "imdb_rank": 81,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "a5125b1a-7836-549a-9b0a-b7ec62e28022",
+   "title": "Avatar",
+   "year": 2009,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "2628fd93-f565-5212-8d79-2379c8829ffc",
+   "title": "Inglourious Basterds",
+   "year": 2009,
+   "imdb_rank": 67,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "b96e4939-8967-504d-bd4b-443445eacf3f",
+   "title": "The Hangover",
+   "year": 2009,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": true
+  },
+  {
+   "id": "e340f4b4-b26c-50a8-8f72-f6d1b0fa9865",
+   "title": "The Hurt Locker",
+   "year": 2009,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture"
+   ],
+   "seen": true
+  },
+  {
+   "id": "51715992-b98e-58a3-9b7a-c85ffdbdcd7f",
+   "title": "Up",
+   "year": 2009,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "833f364a-23fe-5f12-9d4b-7dbe5eff38eb",
+   "title": "Incendies",
+   "year": 2010,
+   "imdb_rank": 95,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "df7eba7d-ba6d-5c48-af7a-8d2dc2fc46f4",
+   "title": "Inception",
+   "year": 2010,
+   "imdb_rank": 13,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "a8f9eaf4-7bb1-5df2-844f-9a2c2b2b7ce6",
+   "title": "The Kids Are All Right",
+   "year": 2010,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "86cb5f0c-0388-51b4-9f72-2ad429f51af5",
+   "title": "The King's Speech",
+   "year": 2010,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture"
+   ],
+   "seen": false
+  },
+  {
+   "id": "35148395-52eb-5f69-8de2-09d0605925ab",
+   "title": "The Social Network",
+   "year": 2010,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": true
+  },
+  {
+   "id": "b618657b-a10a-59e5-9307-231b0014b6b8",
+   "title": "Toy Story 3",
+   "year": 2010,
+   "imdb_rank": 93,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "fab7c0cd-2aa1-510c-b247-fdad3f092e55",
+   "title": "Bridesmaids",
+   "year": 2011,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "273c0ff9-f9f8-5905-9589-2ab8ec18303c",
+   "title": "Moneyball",
+   "year": 2011,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "00df3592-6ad9-56ae-958b-049f8e4ec91e",
+   "title": "The Artist",
+   "year": 2011,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "a52e3bb2-231a-5cae-96fe-3f2a4c86e8b5",
+   "title": "The Descendants",
+   "year": 2011,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": true
+  },
+  {
+   "id": "259d1e0b-633a-5f69-a0b5-b12692ed4b31",
+   "title": "The Intouchables",
+   "year": 2011,
+   "imdb_rank": 48,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "9f7aa25e-1deb-539e-b9c5-2e52b0220428",
+   "title": "21 Jump Street",
+   "year": 2012,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "1560c223-c05e-5ff0-bd0b-86460932483f",
+   "title": "Argo",
+   "year": 2012,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": true
+  },
+  {
+   "id": "387dcde3-5e25-5261-80c8-025b8825809a",
+   "title": "Django Unchained",
+   "year": 2012,
+   "imdb_rank": 50,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "04936b10-0ec8-5295-837d-e6c7d55bb63f",
+   "title": "Les Mis\u00e9rables",
+   "year": 2012,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": true
+  },
+  {
+   "id": "620d07df-15c5-5508-a670-755fc88b2ee7",
+   "title": "Skyfall",
+   "year": 2012,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "08c05e79-77d7-50b0-a40d-2e6d5c9bf403",
+   "title": "The Avengers",
+   "year": 2012,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "48e619ec-b808-58b6-a64c-1c7040ffb240",
+   "title": "The Dark Knight Rises",
+   "year": 2012,
+   "imdb_rank": 77,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "f20f3543-4bdd-53e7-9e20-4688ff459a42",
+   "title": "The Hunt",
+   "year": 2012,
+   "imdb_rank": 99,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "90e39c4a-59d6-5c1f-9173-7d5429d6dfd4",
+   "title": "12 Years a Slave",
+   "year": 2013,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "86f657e4-1cb9-5db5-aef0-a2486ae4ee4d",
+   "title": "American Hustle",
+   "year": 2013,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "0c58f822-0857-5137-b05b-16368a69739b",
+   "title": "Frozen",
+   "year": 2013,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "73237624-a962-54f5-b1ca-d15c2d7c124f",
+   "title": "Gravity",
+   "year": 2013,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "d31e60d7-b63a-588e-be06-5d926a842aa1",
+   "title": "The Wolf of Wall Street",
+   "year": 2013,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "98214e9d-bb9f-5d6c-9681-598d0b260d62",
+   "title": "Birdman",
+   "year": 2014,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture"
+   ],
+   "seen": false
+  },
+  {
+   "id": "995c0a16-761c-5c3f-893c-2dbcce3fa578",
+   "title": "Boyhood",
+   "year": 2014,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "0539d646-4fc0-5619-977b-bd2d915207cc",
+   "title": "Gone Girl",
+   "year": 2014,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "4ca34ea0-9802-50d4-8710-dcdd2e50cccc",
+   "title": "Guardians of the Galaxy",
+   "year": 2014,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "cedd15a7-adba-5d4d-91fe-fa261413cd8e",
+   "title": "Interstellar",
+   "year": 2014,
+   "imdb_rank": 17,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "aa140bb6-fcf5-5054-850f-b025cb8ef25d",
+   "title": "The Grand Budapest Hotel",
+   "year": 2014,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "07da42d9-7ee9-5ae9-ba5f-ba0d70bc4163",
+   "title": "Whiplash",
+   "year": 2014,
+   "imdb_rank": 41,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "afd292f0-ddf8-5300-8b0e-e5731ce590b7",
+   "title": "Inside Out",
+   "year": 2015,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "e6285692-6815-5474-ac8b-b1e0fb53553e",
+   "title": "Mad Max: Fury Road",
+   "year": 2015,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "3c459d52-eef9-5aa2-9dd2-0364e0173ae6",
+   "title": "Spotlight",
+   "year": 2015,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture"
+   ],
+   "seen": true
+  },
+  {
+   "id": "6dcf2da8-4c99-5492-99ba-bae81ed98fce",
+   "title": "The Martian",
+   "year": 2015,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": true
+  },
+  {
+   "id": "be056116-391b-54ca-8d03-777c82d0a14d",
+   "title": "The Revenant",
+   "year": 2015,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "0c22cae9-95d1-5316-87c5-89585c98cff0",
+   "title": "Arrival",
+   "year": 2016,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "3f84fe86-de8a-52b0-b7e3-fa0c9faffe40",
+   "title": "Deadpool",
+   "year": 2016,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "e8ca98dc-1b3e-53ed-b8db-6f31c9ba2f6f",
+   "title": "La La Land",
+   "year": 2016,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "6c5a073b-e1c8-59bf-9f75-c95fd3826b26",
+   "title": "Moonlight",
+   "year": 2016,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "76f62c79-a676-557f-b38e-911c3db85aca",
+   "title": "Your Name",
+   "year": 2016,
+   "imdb_rank": 79,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "374c3192-e32f-5189-95df-583bd289ce19",
+   "title": "Coco",
+   "year": 2017,
+   "imdb_rank": 75,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "790d698d-4d8d-5756-b73f-8e619eb5a050",
+   "title": "Dunkirk",
+   "year": 2017,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "8df227e3-b890-5aa2-9be1-f1b1a4c94f3c",
+   "title": "Get Out",
+   "year": 2017,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "ddd7c51f-124b-5a42-8422-e06afdda432f",
+   "title": "Lady Bird",
+   "year": 2017,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "6121fe4d-41c4-5581-91e6-3adfdb51750a",
+   "title": "The Shape of Water",
+   "year": 2017,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture"
+   ],
+   "seen": false
+  },
+  {
+   "id": "3976e79e-4d59-57d9-b605-02f6bce35b93",
+   "title": "Three Billboards Outside Ebbing, Missouri",
+   "year": 2017,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": true
+  },
+  {
+   "id": "effd1a75-1241-59ba-afb9-7da164f54d59",
+   "title": "A Star Is Born",
+   "year": 2018,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "8acf9b25-f560-59e6-8944-97a0827a7ef3",
+   "title": "Avengers: Infinity War",
+   "year": 2018,
+   "imdb_rank": 58,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "a09490d3-493d-595e-a229-dabea2de6d38",
+   "title": "Black Panther",
+   "year": 2018,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "3116e60e-c072-5511-9ee5-757d61e4838b",
+   "title": "Bohemian Rhapsody",
+   "year": 2018,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": true
+  },
+  {
+   "id": "945172bd-c0db-517a-a11e-196cb91121ce",
+   "title": "Capernaum",
+   "year": 2018,
+   "imdb_rank": 88,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "390374e8-832d-5395-8e7c-65a598238406",
+   "title": "Crazy Rich Asians",
+   "year": 2018,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "9fdd6999-ec16-54a2-b02e-26d2401af9dc",
+   "title": "Green Book",
+   "year": 2018,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "cca756b2-f9f9-5e94-9920-0b27044c9d49",
+   "title": "Spider-Man: Into the Spider-Verse",
+   "year": 2018,
+   "imdb_rank": 62,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "5af9a0cb-b925-589a-b450-d580de3a55ef",
+   "title": "1917",
+   "year": 2019,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": true
+  },
+  {
+   "id": "9dbaac19-0a45-564e-9b68-c15085b9b515",
+   "title": "Avengers: Endgame",
+   "year": 2019,
+   "imdb_rank": 72,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "0353c205-80c7-5097-b7c8-5bc64a622129",
+   "title": "Joker",
+   "year": 2019,
+   "imdb_rank": 91,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "e6218530-f0e5-57d5-8438-faf14cc8abf1",
+   "title": "Knives Out",
+   "year": 2019,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "e2b696a6-6454-5e9c-bda7-f394cc356575",
+   "title": "Once Upon a Time in Hollywood",
+   "year": 2019,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": true
+  },
+  {
+   "id": "b05f936e-fc17-5ade-b3e3-9979583735ce",
+   "title": "Parasite",
+   "year": 2019,
+   "imdb_rank": 35,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [
+    "Oscar Best Picture"
+   ],
+   "seen": false
+  },
+  {
+   "id": "ac2c66a4-8713-5501-a233-f15db2d9e4ac",
+   "title": "Borat Subsequent Moviefilm",
+   "year": 2020,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "9686d200-02e6-57f3-a56a-44c94bf57a23",
+   "title": "Nomadland",
+   "year": 2020,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "0392a53e-df0c-551c-8e35-f2e7ebc9f759",
+   "title": "Soul",
+   "year": 2020,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "00fb8131-cb4c-5d6e-b36d-d7645af82add",
+   "title": "CODA",
+   "year": 2021,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture"
+   ],
+   "seen": false
+  },
+  {
+   "id": "18b37005-28b7-55b5-9910-c27da8fe614c",
+   "title": "Dune",
+   "year": 2021,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "f487194b-464e-5f1b-b1fd-d498dabc72d0",
+   "title": "Encanto",
+   "year": 2021,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "8a96dd2c-bec6-5cfd-b93b-da3456d59952",
+   "title": "Spider-Man: No Way Home",
+   "year": 2021,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "a36b0071-7fa5-508e-a01a-a2db740e7f7f",
+   "title": "The Power of the Dog",
+   "year": 2021,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "07ca38e8-7244-5dd1-aafa-2ed0be3e9d12",
+   "title": "West Side Story",
+   "year": 2021,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "3849f731-7a30-5818-bbe8-23a72cfc3dd2",
+   "title": "Everything Everywhere All at Once",
+   "year": 2022,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture"
+   ],
+   "seen": false
+  },
+  {
+   "id": "cfcda946-2f5b-58d9-982a-c1108c13e998",
+   "title": "The Banshees of Inisherin",
+   "year": 2022,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "43ddf711-ca1a-5509-9a7f-6b20f9e6fd90",
+   "title": "The Fabelmans",
+   "year": 2022,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "97b36caf-068b-5f32-bf12-6a86fc18b6c6",
+   "title": "Top Gun: Maverick",
+   "year": 2022,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "636eeae2-617e-55c6-8418-d03adaca2466",
+   "title": "12th Fail",
+   "year": 2023,
+   "imdb_rank": 74,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "fc789f64-d0bf-5d52-b4fc-36e186ce0ad9",
+   "title": "Barbie",
+   "year": 2023,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "adb18a82-a099-5b3b-99a9-e709c0a877d8",
+   "title": "Oppenheimer",
+   "year": 2023,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "8a80f0a7-5de2-5514-aa4a-34394f05c723",
+   "title": "Poor Things",
+   "year": 2023,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "2631de4e-7aa2-5144-bb0b-b695242873f0",
+   "title": "Spider-Man: Across the Spider-Verse",
+   "year": 2023,
+   "imdb_rank": 44,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "a0da3c4a-3faf-5774-91a1-df79cc9b7218",
+   "title": "The Holdovers",
+   "year": 2023,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "84d66bbc-2f6f-5e6e-ae7d-b1f545f2c710",
+   "title": "Anora",
+   "year": 2024,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture"
+   ],
+   "seen": false
+  },
+  {
+   "id": "e32db902-da34-5f43-b5c5-3e53ece1c034",
+   "title": "Attack on Titan: The Last Attack",
+   "year": 2024,
+   "imdb_rank": 80,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "2471d9f1-f44b-5e63-82d9-a4e667fcbbf4",
+   "title": "Dune: Part Two",
+   "year": 2024,
+   "imdb_rank": 60,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  },
+  {
+   "id": "2bcc68df-e211-5c3d-bd20-104640ff7281",
+   "title": "Emilia P\u00e9rez",
+   "year": 2024,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "2084ab58-cc21-54c0-a818-cff4eba567ba",
+   "title": "The Brutalist",
+   "year": 2024,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "f6b7f1d7-3d61-5091-ae13-b323fba04621",
+   "title": "The Wild Robot",
+   "year": 2024,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "33497f15-8315-539c-9cf3-8ba0266b5a03",
+   "title": "Wicked",
+   "year": 2024,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "e10afba2-ad55-5df5-bdd5-445f6e912b66",
+   "title": "Hamnet",
+   "year": 2025,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Globe Best Drama"
+   ],
+   "seen": false
+  },
+  {
+   "id": "e4f55c02-ca52-5c10-a4db-e1c24e3323f5",
+   "title": "One Battle After Another",
+   "year": 2025,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [
+    "Oscar Best Picture",
+    "Globe Best Musical/Comedy"
+   ],
+   "seen": false
+  },
+  {
+   "id": "9434c7f4-bd63-528a-802e-af067865d66a",
+   "title": "Sinners",
+   "year": 2025,
+   "imdb_rank": null,
+   "sources": [
+    "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "ee307139-7fa1-5161-8582-f6255fe61264",
+   "title": "The Odyssey",
+   "year": 2026,
+   "imdb_rank": 92,
+   "sources": [
+    "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": true
+  }
+ ],
+ "queue": [
+  {
+   "id": "c381c75b-13d6-5841-a8e8-0677bcb1a0df",
+   "legacy_id": 1,
+   "title": "The Godfather",
+   "year": 1972,
+   "runtime_min": 175,
+   "pitch": "Confirmed gap: Bryan has not seen any of The Godfather films. Not this one, not Part II, not Part III.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "home",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "94a67bd8-af2e-5429-93ab-5d77abcdfcd4",
+   "legacy_id": 2,
+   "title": "A James Bond film (any of them)",
+   "year": null,
+   "runtime_min": null,
+   "pitch": "Confirmed gap: not a single James Bond film, ever. Tell him where to start.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "b633c571-f0e9-5e88-9f29-381c6f440bdb",
+   "legacy_id": 3,
+   "title": "An Indiana Jones film (any of them)",
+   "year": null,
+   "runtime_min": null,
+   "pitch": "Confirmed gap: no Indiana Jones at all. Raiders first, presumably. Fight it out in the comments.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "5e2ba4a3-2098-5b96-b0d5-8e7078d6b230",
+   "legacy_id": 4,
+   "title": "It's a Wonderful Life",
+   "year": 1946,
+   "runtime_min": 130,
+   "pitch": "Confirmed gap: never seen it. Yes, really, not even at Christmas.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "home",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "5e427e4c-d7f8-585d-ad43-2cf9cfee54a2",
+   "legacy_id": 5,
+   "title": "The Wizard of Oz",
+   "year": 1939,
+   "runtime_min": 102,
+   "pitch": "Confirmed gap: never seen it. Somewhere over the rainbow is uncharted territory.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [],
+   "comments": [
+    {
+     "author": "Bryan",
+     "body": "Abby: he's not seen The Wizard of Oz, which is just categorically strange.",
+     "created_at": "2026-12-28T05:01:52.055Z"
+    }
+   ],
+   "awards": []
+  },
+  {
+   "id": "432fd9b3-0f4d-5c80-bbd9-660758ece48a",
+   "legacy_id": 6,
+   "title": "Ghostbusters",
+   "year": 1984,
+   "runtime_min": 105,
+   "pitch": "Confirmed gap: none of the '80s classic comedies, starting with this one.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "7c59beb1-8294-5da4-8367-ff01311a3588",
+   "legacy_id": 7,
+   "title": "The Goonies",
+   "year": 1985,
+   "runtime_min": 114,
+   "pitch": "Confirmed gap: never seen it. Hey you guys, fix this.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "1e035dd6-d89f-5a84-8187-41ef7588df51",
+   "legacy_id": 8,
+   "title": "Caddyshack",
+   "year": 1980,
+   "runtime_min": 98,
+   "pitch": "Confirmed gap: never seen it. A man who plays golf, no less.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "7c100cb5-d542-5c09-8a97-09251d8d31c9",
+   "legacy_id": 9,
+   "title": "The Breakfast Club",
+   "year": 1985,
+   "runtime_min": 97,
+   "pitch": "Confirmed gap, via Abby in the background: Bryan has not seen it. A defining movie of his generation that the IMDb Top 100 misses.",
+   "added_by": "Abby",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [
+    {
+     "voter_name": "Abby"
+    }
+   ],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "c5f37ab3-cab1-58e8-bdd2-fb9ee99e0ee4",
+   "legacy_id": 10,
+   "title": "Blazing Saddles",
+   "year": 1974,
+   "runtime_min": 93,
+   "pitch": "Abby: no Mel Brooks besides The Producers. Starting here.",
+   "added_by": "Abby",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [
+    {
+     "voter_name": "Abby"
+    }
+   ],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "482b3484-8c54-58ec-bb01-c25bfef20c80",
+   "legacy_id": 11,
+   "title": "Young Frankenstein",
+   "year": 1974,
+   "runtime_min": 106,
+   "pitch": "Abby: no Mel Brooks besides The Producers. This one too.",
+   "added_by": "Abby",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [
+    {
+     "voter_name": "Abby"
+    }
+   ],
+   "comments": [
+    {
+     "author": "Bryan",
+     "body": "Bryan thinks he saw it in third grade and doesn't remember it. Counts as a gap; this is a rewatch.",
+     "created_at": "2026-12-28T05:09:01.971Z"
+    }
+   ],
+   "awards": []
+  },
+  {
+   "id": "2a874eea-a56e-5b2b-ac97-802f70b5c378",
+   "legacy_id": 12,
+   "title": "Willy Wonka & the Chocolate Factory",
+   "year": 1971,
+   "runtime_min": 100,
+   "pitch": "Abby: he's not seen the Gene Wilder one, which is criminal.",
+   "added_by": "Abby",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [
+    {
+     "voter_name": "Abby"
+    }
+   ],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "f07e1883-f4ff-58bd-b810-0ba43234ed29",
+   "legacy_id": 13,
+   "title": "The Karate Kid",
+   "year": 1984,
+   "runtime_min": 126,
+   "pitch": "Confirmed gap: not this one or any follow-ups. Born the same year, no less.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [
+    {
+     "voter_name": "Bryan"
+    }
+   ],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "93f7e2e6-65ed-5a97-a663-58220f8f005f",
+   "legacy_id": 14,
+   "title": "Beetlejuice",
+   "year": 1988,
+   "runtime_min": 92,
+   "pitch": "Confirmed gap.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [
+    {
+     "voter_name": "Bryan"
+    }
+   ],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "342226e4-5c32-535d-83e0-8e6e1ddd6950",
+   "legacy_id": 15,
+   "title": "The Princess Bride",
+   "year": 1987,
+   "runtime_min": 98,
+   "pitch": "Confirmed gap. Inconceivable, apparently.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [
+    {
+     "voter_name": "Bryan"
+    }
+   ],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "7e889360-e13b-5ff5-b348-d33a937a6d38",
+   "legacy_id": 16,
+   "title": "National Lampoon's Animal House",
+   "year": 1978,
+   "runtime_min": 109,
+   "pitch": "Harold Ramis co-wrote it and was in Bryan's fraternity at his school. Bryan still hasn't seen Bluto.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [
+    {
+     "voter_name": "Bryan"
+    }
+   ],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "887a851a-5182-5e69-9b8e-2391da511d44",
+   "legacy_id": 17,
+   "title": "Stripes",
+   "year": 1981,
+   "runtime_min": 106,
+   "pitch": "Confirmed gap. More Ramis.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [
+    {
+     "voter_name": "Bryan"
+    }
+   ],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "9a6e3705-d870-5f58-841f-fb8d9ee81d8b",
+   "legacy_id": 18,
+   "title": "National Lampoon's Vacation",
+   "year": 1983,
+   "runtime_min": 98,
+   "pitch": "Confirmed gap, sequels included. Ramis wrote it.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [
+    {
+     "voter_name": "Bryan"
+    }
+   ],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "1091cbcc-a3a3-5edb-bb35-f2ef51c409f9",
+   "legacy_id": 19,
+   "title": "Pretty in Pink",
+   "year": 1986,
+   "runtime_min": 96,
+   "pitch": "No Brat Pack at all, per Bryan.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [
+    {
+     "voter_name": "Bryan"
+    }
+   ],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "fad5455b-2d0a-5d6f-89ce-05a15bccea27",
+   "legacy_id": 20,
+   "title": "Sixteen Candles",
+   "year": 1984,
+   "runtime_min": 93,
+   "pitch": "No Brat Pack at all, per Bryan. Released the year he was born.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [
+    {
+     "voter_name": "Bryan"
+    }
+   ],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "8e9adba7-1944-5eb8-9962-886f109f7cdc",
+   "legacy_id": 21,
+   "title": "St. Elmo's Fire",
+   "year": 1985,
+   "runtime_min": 110,
+   "pitch": "No Brat Pack at all, per Bryan. This is the namesake one.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [
+    {
+     "voter_name": "Bryan"
+    }
+   ],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "49eff3cc-e7bc-520d-941d-b57f5c38be92",
+   "legacy_id": 22,
+   "title": "Little Shop of Horrors",
+   "year": 1986,
+   "runtime_min": 94,
+   "pitch": "Abby asked. Bryan: nope, haven't seen it.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [
+    {
+     "voter_name": "Bryan"
+    }
+   ],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "ded4e015-b4a8-5426-9557-4d605269ca73",
+   "legacy_id": 24,
+   "title": "Monty Python's The Meaning of Life",
+   "year": 1983,
+   "runtime_min": 107,
+   "pitch": "Abby insists. Bryan will endure it.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [
+    {
+     "voter_name": "Bryan"
+    }
+   ],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "95468ae0-622f-56e5-871d-700d5a903ac3",
+   "legacy_id": 25,
+   "title": "And Now for Something Completely Different",
+   "year": 1971,
+   "runtime_min": 88,
+   "pitch": "Abby insists. Bryan is not a big Monty Python fan and will endure it.",
+   "added_by": "Bryan",
+   "tier": "unranked",
+   "watch_context": "plane",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": false,
+   "votes": [
+    {
+     "voter_name": "Bryan"
+    }
+   ],
+   "comments": [],
+   "awards": []
+  },
+  {
+   "id": "39339bac-a0a1-5f06-814f-857e50f6eec3",
+   "legacy_id": 26,
+   "title": "Pulp Fiction",
+   "year": 1994,
+   "runtime_min": null,
+   "pitch": "Bryan's pick for tonight.",
+   "added_by": "Bryan",
+   "tier": "must",
+   "watch_context": "any",
+   "status": "queued",
+   "bryan_rating": null,
+   "bryan_note": "",
+   "watched_at": null,
+   "featured": true,
+   "votes": [
+    {
+     "voter_name": "Bryan"
+    }
+   ],
+   "comments": [],
+   "awards": []
+  }
+ ]
+}
