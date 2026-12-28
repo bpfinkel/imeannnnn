@@ -110,7 +110,7 @@ export default function Page() {
             <div className="eyebrow">Tonight's feature</div>
             <div className="font-display" style={{ fontSize: 48 }}>{featured.title} <span style={{ fontSize: 24, color: 'var(--dim)' }}>({featured.year})</span></div>
             <p style={{ fontStyle: 'italic' }}>“{featured.pitch}”</p>
-            <p style={{ fontSize: 14, color: 'var(--dim)' }}>{featured.votes.length} {featured.votes.length === 1 ? 'person says' : 'people say'} damn it, Bryan{featured.tier === 'must' ? ' · Must-see in 2027' : ''}</p>
+            <p style={{ fontSize: 14, color: 'var(--dim)' }}>{featured.votes.length} {featured.votes.length === 1 ? 'person says' : 'people say'} damnit, Bryan{featured.tier === 'must' ? ' · Must-see in 2027' : ''}</p>
           </section>
         )}
 
