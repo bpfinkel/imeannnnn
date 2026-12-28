@@ -58,13 +58,20 @@ export default function Page() {
     if (!r.ok) { const e = await r.json().catch(() => ({})); throw new Error(e.error || 'failed'); }
     return r.json();
   }
+  function ensureName() {
+    if (name.trim()) return name.trim();
+    const entered = prompt('Your name first, so Bryan knows who to blame:');
+    if (entered?.trim()) { setName(entered.trim()); return entered.trim(); }
+    setNotice('Add your name first, so Bryan knows who to blame.');
+    return null;
+  }
   async function nominate(title, pitch = form.pitch) {
-    if (!name.trim()) return setNotice('Add your name first, so Bryan knows who to blame.');
+    const who = ensureName(); if (!who) return;
     if (!title.trim()) return setNotice("Name the movie he hasn't seen.");
     try {
-      await post('/api/public', { type: 'nominate', name, title, pitch, year: form.year ? Number(form.year) : null, website: form.website, fingerprint: fingerprint() });
+      await post('/api/public', { type: 'nominate', name: who, title, pitch, year: form.year ? Number(form.year) : null, website: form.website, fingerprint: fingerprint() });
       setForm({ title: '', year: '', runtime: '', pitch: '', context: 'any', website: '' });
-      setNotice('On the marquee.'); load();
+      setNotice(`On the marquee: ${title} is in the queue below.`); load();
     } catch (e) { setNotice(e.message); }
   }
   async function admin(body) { try { await post('/api/admin', body); load(); } catch (e) { setNotice(e.message); } }
@@ -259,8 +266,8 @@ export default function Page() {
                         <div style={{ display: 'flex', gap: 8 }}>
                           <input placeholder="Where should he start? What will he love?" value={commentText[m.id] || ''} onChange={(e) => setCommentText({ ...commentText, [m.id]: e.target.value })} />
                           <button className="pill on" onClick={async () => {
-                            if (!name.trim()) return setNotice('Add your name first, so Bryan knows who to blame.');
-                            await post('/api/public', { type: 'comment', name, movieId: m.id, body: commentText[m.id], website: '' }).catch((e) => setNotice(e.message));
+                            const who = ensureName(); if (!who) return;
+                            await post('/api/public', { type: 'comment', name: who, movieId: m.id, body: commentText[m.id], website: '' }).then(() => setNotice('Thought posted.')).catch((e) => setNotice(e.message));
                             setCommentText({ ...commentText, [m.id]: '' }); load();
                           }}>Post</button>
                         </div>
@@ -280,8 +287,8 @@ export default function Page() {
                     )}
                   </div>
                   <button onClick={async () => {
-                    if (!name.trim()) return setNotice('Add your name first, so Bryan knows who to blame.');
-                    await post('/api/public', { type: 'vote', name, movieId: m.id, fingerprint: fingerprint(), website: '' }).catch((e) => setNotice(e.message)); load();
+                    const who = ensureName(); if (!who) return;
+                    await post('/api/public', { type: 'vote', name: who, movieId: m.id, fingerprint: fingerprint(), website: '' }).then(() => setNotice(`Damnit, Bryan: vote counted for ${m.title}.`)).catch((e) => setNotice(e.message)); load();
                   }} style={{ alignSelf: 'flex-start', border: '1.5px solid var(--border)', background: 'var(--bg)', borderRadius: 12, padding: '8px 12px', cursor: 'pointer', color: 'var(--text)' }}>
                     <div className="font-display" style={{ fontSize: 24 }}>{m.votes.length}</div>
                     <div style={{ fontSize: 10, textTransform: 'uppercase' }}>Damnit,<br />Bryan</div>
@@ -293,6 +300,11 @@ export default function Page() {
         </details>
         {data.demo && <p style={{ fontSize: 12, color: 'var(--dim)', textAlign: 'center' }}>Preview data from the Space — Supabase not connected yet.</p>}
       </main>
+      {notice && (
+        <div role="status" onClick={() => setNotice('')} style={{ position: 'fixed', left: 16, right: 16, bottom: 16, zIndex: 50, maxWidth: 560, margin: '0 auto', background: 'var(--marquee)', color: 'var(--marquee-text)', border: '2px solid var(--amber)', borderRadius: 12, padding: '14px 18px', fontWeight: 700, textAlign: 'center', boxShadow: '0 8px 30px rgba(0,0,0,.35)', cursor: 'pointer' }}>
+          {notice}
+        </div>
+      )}
     </div>
   );
 }
