@@ -56,8 +56,7 @@ export default function Page() {
   const queuedChecklistIds = new Set(data.queue.map((m) => m.checklist_item_id).filter(Boolean));
   const inQueue = (i) => queuedChecklistIds.has(i.id)
     || data.queue.some((m) => normalizeTitle(m.title) === normalizeTitle(i.title) && (!m.year || m.year === i.year));
-  const sortedQueue = [...data.queue].sort((a, b) =>
-    (b.tier === 'must') - (a.tier === 'must') || b.votes.length - a.votes.length);
+  const sortedQueue = [...data.queue].sort((a, b) => b.votes.length - a.votes.length);
 
   async function post(url, body) {
     const r = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
