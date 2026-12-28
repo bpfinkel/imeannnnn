@@ -141,7 +141,7 @@ export default function Page() {
         <p className="eyebrow" style={{ color: 'var(--amber)', letterSpacing: '.3em' }}>Now showing · 52 films in 2027 · One a week</p>
         <h1 className="font-display" style={{ fontSize: 72, lineHeight: 1, margin: 0 }}>IMDB</h1>
         <div className="font-display" style={{ fontSize: 30 }}>I Mean, Damnit, Bryan</div>
-        <p style={{ maxWidth: 448, margin: '10px auto', fontSize: 14, opacity: .85 }}>Bryan hasn't seen the movies everyone else has. Add one, vote up the worst offenses.</p>
+        <p style={{ maxWidth: 560, margin: '14px auto', fontSize: 'clamp(20px, 5vw, 26px)', fontWeight: 600, lineHeight: 1.35, opacity: .95 }}>Bryan hasn't seen the movies everyone else has. Add one, vote up the worst offenses.</p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px 24px', justifyContent: 'center' }}>
           {[[stats.unseen, 'Still unseen'], [stats.watched, 'Of 52 watched'], [stats.ticked, `Of ${stats.total} ticked, all decades`], [stats.imdb, `Of ${stats.imdbTotal} IMDb 100 ticked`]].map(([n, l]) => (
             <div key={l}><div className="font-display" style={{ fontSize: 36, color: 'var(--amber)' }}>{n}</div>
