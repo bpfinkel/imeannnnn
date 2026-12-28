@@ -223,7 +223,7 @@ export default function Page() {
                 <span style={{ color: 'var(--dim)' }}> / {items.length} ticked · {items.length ? Math.round(t / items.length * 100) : 0}%</span> <span className="chev">▸</span></span>
               </summary>
               <div className="bar" style={{ height: 8, margin: '8px 0' }}><i style={{ width: `${items.length ? t / items.length * 100 : 0}%` }} /></div>
-              <p style={{ fontSize: 14, color: 'var(--dim)' }}>50 of the greatest sports movies of all time, drawn primarily from Rotten Tomatoes' 150 Best Sports Movies list. Same films, same ticks as the decade sections above: check one here and it checks there too.</p>
+              <p style={{ fontSize: 14, color: 'var(--dim)' }}>{stats.sportsTotal} of the greatest sports movies of all time, drawn from Rotten Tomatoes' 150 Best Sports Movies list and Esquire's 50 Best Sports Movies list. Same films, same ticks as the decade sections above: check one here and it checks there too.</p>
               {shown.length === 0 && <p style={{ color: 'var(--dim)' }}>Nothing matches that filter.</p>}
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(260px,1fr))', columnGap: 20, maxHeight: '60vh', overflowY: 'auto' }}>
                 {shown.map(renderRow)}

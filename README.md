@@ -46,3 +46,12 @@ Stored as a `sports` tag in `checklist_items.sources` (`supabase/sports.sql`,
 idempotent) — one row per film, so the Sports section and decade sections share
 the same `seen` tick. 8 titles already existed and were tagged; 42 were added
 (checklist 307 -> 349), all starting unticked except Bryan's existing ticks.
+
+## Space retirement (Dec 28, 2026)
+bryanfinkel.com is the only source of truth; the Muse Space was retired after
+a full reconciliation. The Space's Esquire sports list was merged into the
+site's sports tag (`supabase/space-retirement-merge.sql`, idempotent): 16
+titles added, The Big Lebowski tagged. Final counts at retirement: checklist
+365, ticked 121, Sports 67 (5 ticked), queue 29, votes 19, comments 2.
+Bryan ticks via the admin passcode login on the site (ADMIN_PASSCODE in Vercel
+env vars).
