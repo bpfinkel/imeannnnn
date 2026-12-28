@@ -46,6 +46,28 @@
    "seen": false
   },
   {
+   "id": "f178e45e-902a-5b25-bea0-c3796c44acfb",
+   "title": "The Pride of the Yankees",
+   "year": 1942,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "76d38f48-ff54-5fe6-9a85-bce0bb7e5621",
+   "title": "National Velvet",
+   "year": 1944,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
    "id": "b4b1771a-4f0f-5df0-b4e8-2e7a1d7c4847",
    "title": "It's a Wonderful Life",
    "year": 1946,
@@ -156,6 +178,17 @@
    "seen": false
   },
   {
+   "id": "f0f0b8f5-a198-54d4-abec-cc6aa8c95431",
+   "title": "The Hustler",
+   "year": 1961,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
    "id": "d1ddfac7-c2f2-5c7d-8c60-487faa380174",
    "title": "Harakiri",
    "year": 1962,
@@ -244,12 +277,56 @@
    "seen": false
   },
   {
+   "id": "dc1a7081-5b29-5d8b-91ce-2b6ae79da910",
+   "title": "The Longest Yard",
+   "year": 1974,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
    "id": "5eb96720-fa1d-5442-911e-d7ee36982c28",
    "title": "One Flew Over the Cuckoo's Nest",
    "year": 1975,
    "imdb_rank": 19,
    "sources": [
     "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "4aba0b24-0dd8-5b79-923c-666527e54f04",
+   "title": "Rocky",
+   "year": 1976,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "abc32fb0-dd1e-5e29-b167-99e82bea116b",
+   "title": "The Bad News Bears",
+   "year": 1976,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "4f3cc126-19ea-58fa-840a-e2f0adb34ccb",
+   "title": "Slap Shot",
+   "year": 1977,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
    ],
    "awards": [],
    "seen": false
@@ -288,6 +365,17 @@
    "seen": false
   },
   {
+   "id": "13690399-5589-5e24-9fdb-37b583ea7e45",
+   "title": "Breaking Away",
+   "year": 1979,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
    "id": "42007cc7-d448-5f3e-b0de-a26f5882d644",
    "title": "Airplane!",
    "year": 1980,
@@ -304,7 +392,8 @@
    "year": 1980,
    "imdb_rank": null,
    "sources": [
-    "popular-canon"
+    "popular-canon",
+    "sports"
    ],
    "awards": [],
    "seen": false
@@ -334,6 +423,17 @@
     "Oscar Best Picture",
     "Globe Best Drama"
    ],
+   "seen": false
+  },
+  {
+   "id": "570c3f84-fb17-506f-9611-842f5843be87",
+   "title": "Raging Bull",
+   "year": 1980,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
    "seen": false
   },
   {
@@ -377,7 +477,8 @@
    "year": 1981,
    "imdb_rank": null,
    "sources": [
-    "popular-canon"
+    "popular-canon",
+    "sports"
    ],
    "awards": [
     "Oscar Best Picture"
@@ -617,7 +718,19 @@
    "year": 1984,
    "imdb_rank": null,
    "sources": [
-    "popular-canon"
+    "popular-canon",
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "7e0b01ad-4aee-5b76-bb51-798aec153150",
+   "title": "The Natural",
+   "year": 1984,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
    ],
    "awards": [],
    "seen": false
@@ -751,6 +864,17 @@
    "seen": false
   },
   {
+   "id": "f694d7a6-6e9c-502a-a6eb-3318ca8f533c",
+   "title": "Hoosiers",
+   "year": 1986,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
    "id": "fd8c0428-c578-5598-8a71-6ac1a2dc4219",
    "title": "Platoon",
    "year": 1986,
@@ -774,6 +898,17 @@
    ],
    "awards": [],
    "seen": true
+  },
+  {
+   "id": "75a78120-ae74-5cd4-8ac8-e77c9eea79e1",
+   "title": "The Color of Money",
+   "year": 1986,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
   },
   {
    "id": "78a3f50b-fa3e-5a9d-95c6-07ed27f94503",
@@ -869,6 +1004,17 @@
    "seen": true
   },
   {
+   "id": "393a2949-c4aa-51f0-b566-01cee63b26ac",
+   "title": "Bull Durham",
+   "year": 1988,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
    "id": "fc3c7c67-3a9d-50c8-b7be-43a26692ddcb",
    "title": "Cinema Paradiso",
    "year": 1988,
@@ -897,6 +1043,17 @@
    "imdb_rank": null,
    "sources": [
     "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "e8fa1da4-93e1-52c0-97c9-f6e4a62cb11f",
+   "title": "Eight Men Out",
+   "year": 1988,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
    ],
    "awards": [],
    "seen": false
@@ -994,10 +1151,22 @@
    "year": 1989,
    "imdb_rank": null,
    "sources": [
-    "popular-canon"
+    "popular-canon",
+    "sports"
    ],
    "awards": [],
    "seen": true
+  },
+  {
+   "id": "2d7120b2-1762-5372-8f28-625cdc34556f",
+   "title": "Major League",
+   "year": 1989,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
   },
   {
    "id": "c89bf182-463d-58ea-922a-4202dea9c6ec",
@@ -1165,6 +1334,17 @@
    "seen": true
   },
   {
+   "id": "1db61708-2e4c-5a3c-8ab2-192deeac1329",
+   "title": "A League of Their Own",
+   "year": 1992,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
    "id": "e80076ea-bef1-5707-aee9-eba3f19fbf43",
    "title": "Aladdin",
    "year": 1992,
@@ -1237,6 +1417,28 @@
    "seen": true
   },
   {
+   "id": "27f38cc8-b49b-557f-8336-0a40446c233e",
+   "title": "White Men Can't Jump",
+   "year": 1992,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "109daf7b-a3bb-5776-a058-029599ee275c",
+   "title": "Cool Runnings",
+   "year": 1993,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
    "id": "c7a4f720-ca97-52ef-a652-e0c1365c118d",
    "title": "Dazed and Confused",
    "year": 1993,
@@ -1283,6 +1485,17 @@
    "seen": true
   },
   {
+   "id": "2b169c2c-a62e-5ad8-8126-d1303b4c8832",
+   "title": "Rudy",
+   "year": 1993,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
    "id": "7eec64e5-7397-51d8-a068-11b318fe70a9",
    "title": "Schindler's List",
    "year": 1993,
@@ -1294,6 +1507,17 @@
     "Oscar Best Picture",
     "Globe Best Drama"
    ],
+   "seen": false
+  },
+  {
+   "id": "af9662e3-dd46-5786-9fc0-1d24e6769a49",
+   "title": "The Sandlot",
+   "year": 1993,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
    "seen": false
   },
   {
@@ -1320,6 +1544,17 @@
     "Globe Best Drama"
    ],
    "seen": true
+  },
+  {
+   "id": "1d879ad2-6c9b-50df-98ae-d0ddd4c90cb7",
+   "title": "Hoop Dreams",
+   "year": 1994,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
   },
   {
    "id": "a75d0b1e-5336-5ef3-8b16-3777cc1aa1bd",
@@ -1524,7 +1759,8 @@
    "year": 1996,
    "imdb_rank": null,
    "sources": [
-    "popular-canon"
+    "popular-canon",
+    "sports"
    ],
    "awards": [],
    "seen": true
@@ -1552,6 +1788,28 @@
     "Oscar Best Picture",
     "Globe Best Drama"
    ],
+   "seen": false
+  },
+  {
+   "id": "450213d1-1f18-54f2-ab5c-b329a18fc87b",
+   "title": "Tin Cup",
+   "year": 1996,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "5fabbada-2fb4-554d-8474-693279149f8c",
+   "title": "When We Were Kings",
+   "year": 1996,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
    "seen": false
   },
   {
@@ -1643,6 +1901,17 @@
    "imdb_rank": 43,
    "sources": [
     "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "c97966b4-5d8b-5056-a117-c21334988fe5",
+   "title": "He Got Game",
+   "year": 1998,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
    ],
    "awards": [],
    "seen": false
@@ -1850,6 +2119,17 @@
    "seen": false
   },
   {
+   "id": "a93fac36-273d-5d0f-b0b8-aefcc8835fb3",
+   "title": "Remember the Titans",
+   "year": 2000,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
    "id": "14a1493e-fe3c-5041-b940-77d9318dca88",
    "title": "Requiem for a Dream",
    "year": 2000,
@@ -1873,6 +2153,17 @@
     "Globe Best Drama"
    ],
    "seen": true
+  },
+  {
+   "id": "1276c5a1-4a72-592f-b569-8667b62b8a92",
+   "title": "Ali",
+   "year": 2001,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
   },
   {
    "id": "17ebf73e-f12f-5d02-9b3d-f700bac7c220",
@@ -1941,6 +2232,17 @@
    ],
    "awards": [],
    "seen": true
+  },
+  {
+   "id": "d856b790-b935-54c4-a5f7-ef156d9f68f4",
+   "title": "Bend It Like Beckham",
+   "year": 2002,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
   },
   {
    "id": "ee67a829-b400-5118-9421-6f00aa18865b",
@@ -2082,6 +2384,17 @@
    "seen": false
   },
   {
+   "id": "912069ab-34b4-5250-87c6-7d94e1a04512",
+   "title": "Seabiscuit",
+   "year": 2003,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
    "id": "24c75bed-2716-55e0-abaa-d8e8703b336c",
    "title": "The Lord of the Rings: The Return of the King",
    "year": 2003,
@@ -2112,7 +2425,8 @@
    "year": 2004,
    "imdb_rank": null,
    "sources": [
-    "popular-canon"
+    "popular-canon",
+    "sports"
    ],
    "awards": [],
    "seen": true
@@ -2124,6 +2438,17 @@
    "imdb_rank": 100,
    "sources": [
     "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "e5a3fe25-5e6f-52b2-86dd-a95415e777d2",
+   "title": "Friday Night Lights",
+   "year": 2004,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
    ],
    "awards": [],
    "seen": false
@@ -2145,11 +2470,23 @@
    "year": 2004,
    "imdb_rank": null,
    "sources": [
-    "popular-canon"
+    "popular-canon",
+    "sports"
    ],
    "awards": [
     "Oscar Best Picture"
    ],
+   "seen": false
+  },
+  {
+   "id": "da46dc08-9f49-5331-a01b-96e8fdd12d0a",
+   "title": "Miracle",
+   "year": 2004,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
    "seen": false
   },
   {
@@ -2442,6 +2779,17 @@
    "seen": true
   },
   {
+   "id": "eab09b5c-3a1a-58f2-9800-d15d55217dc7",
+   "title": "The Wrestler",
+   "year": 2008,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
    "id": "2e7123d8-bdf2-5d55-a43a-25685915cfaf",
    "title": "Vicky Cristina Barcelona",
    "year": 2008,
@@ -2496,6 +2844,28 @@
    "imdb_rank": 67,
    "sources": [
     "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "1271c145-93a1-55d3-a372-c9b4bc0b7524",
+   "title": "Invictus",
+   "year": 2009,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "d1d23540-dd43-5ec6-a18b-8246f9cb7cea",
+   "title": "The Blind Side",
+   "year": 2009,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
    ],
    "awards": [],
    "seen": false
@@ -2558,6 +2928,17 @@
    ],
    "awards": [],
    "seen": true
+  },
+  {
+   "id": "c8cdf355-c5df-5194-90e9-116e5ed28b5f",
+   "title": "The Fighter",
+   "year": 2010,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
   },
   {
    "id": "a8f9eaf4-7bb1-5df2-844f-9a2c2b2b7ce6",
@@ -2626,7 +3007,8 @@
    "year": 2011,
    "imdb_rank": null,
    "sources": [
-    "popular-canon"
+    "popular-canon",
+    "sports"
    ],
    "awards": [],
    "seen": true
@@ -2665,6 +3047,17 @@
    "imdb_rank": 48,
    "sources": [
     "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "83133e26-6e24-5329-936a-9c962a9706ed",
+   "title": "Warrior",
+   "year": 2011,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
    ],
    "awards": [],
    "seen": false
@@ -2812,6 +3205,17 @@
    "seen": true
   },
   {
+   "id": "89d2ab91-4ba6-59da-b59d-0c2b6461e23e",
+   "title": "Rush",
+   "year": 2013,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
    "id": "d31e60d7-b63a-588e-be06-5d926a842aa1",
    "title": "The Wolf of Wall Street",
    "year": 2013,
@@ -2904,6 +3308,17 @@
    ],
    "awards": [],
    "seen": true
+  },
+  {
+   "id": "57e22170-c949-56df-b67f-bc7577c3c829",
+   "title": "Creed",
+   "year": 2015,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
   },
   {
    "id": "afd292f0-ddf8-5300-8b0e-e5731ce590b7",
@@ -3055,6 +3470,17 @@
    "imdb_rank": null,
    "sources": [
     "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "e4e481dc-65d5-582d-bb3b-6b0589448d9e",
+   "title": "I, Tonya",
+   "year": 2017,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
    ],
    "awards": [],
    "seen": false
@@ -3216,6 +3642,17 @@
    "seen": false
   },
   {
+   "id": "9add949b-2880-5e80-ac92-79ce92e82295",
+   "title": "Ford v Ferrari",
+   "year": 2019,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
    "id": "0353c205-80c7-5097-b7c8-5bc64a622129",
    "title": "Joker",
    "year": 2019,
@@ -3337,6 +3774,17 @@
    "seen": false
   },
   {
+   "id": "3f88a728-7e0e-50c1-b5aa-cc6511d366db",
+   "title": "King Richard",
+   "year": 2021,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
    "id": "8a96dd2c-bec6-5cfd-b93b-da3456d59952",
    "title": "Spider-Man: No Way Home",
    "year": 2021,
@@ -3430,6 +3878,17 @@
    "imdb_rank": 74,
    "sources": [
     "imdb-top-100"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "6120d489-9c2c-5c77-b9a4-101d0ac601be",
+   "title": "Air",
+   "year": 2023,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
    ],
    "awards": [],
    "seen": false
@@ -3573,6 +4032,17 @@
    "imdb_rank": null,
    "sources": [
     "popular-canon"
+   ],
+   "awards": [],
+   "seen": false
+  },
+  {
+   "id": "447efdb5-ff78-5c06-b9bc-609f0c88a388",
+   "title": "F1",
+   "year": 2025,
+   "imdb_rank": null,
+   "sources": [
+    "sports"
    ],
    "awards": [],
    "seen": false

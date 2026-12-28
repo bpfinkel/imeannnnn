@@ -38,3 +38,11 @@ Supabase Management API (checklist 307, ticked 121, queue 25, votes 17, comments
 featured: Pulp Fiction), env vars are set in Vercel for production, preview, and
 development, and pushes to `main` auto-deploy. Still open: custom domain (optional)
 and circulating the announcement with the site link.
+
+## Sports section (Dec 28, 2026)
+50 greatest-sports-movies titles, drawn primarily from Rotten Tomatoes' 150 Best
+Sports Movies of All Time (adjusted Tomatometer), plus King Richard and Air.
+Stored as a `sports` tag in `checklist_items.sources` (`supabase/sports.sql`,
+idempotent) — one row per film, so the Sports section and decade sections share
+the same `seen` tick. 8 titles already existed and were tagged; 42 were added
+(checklist 307 -> 349), all starting unticked except Bryan's existing ticks.

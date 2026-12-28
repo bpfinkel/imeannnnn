@@ -34,11 +34,13 @@ export default function Page() {
     const c = data.checklist, q = data.queue;
     const imdb = c.filter((i) => i.imdb_rank), award = c.filter((i) => i.awards?.length);
     const canon = c.filter((i) => i.sources?.includes('popular-canon'));
+    const sports = c.filter((i) => i.sources?.includes('sports'));
     return {
       ticked: c.filter((i) => i.seen).length, total: c.length,
       imdb: imdb.filter((i) => i.seen).length, imdbTotal: imdb.length,
       award: award.filter((i) => i.seen).length, awardTotal: award.length,
       canon: canon.filter((i) => i.seen).length, canonTotal: canon.length,
+      sports: sports.filter((i) => i.seen).length, sportsTotal: sports.length,
       unseen: q.filter((m) => m.status !== 'watched').length,
       watched: q.filter((m) => m.status === 'watched').length,
     };
@@ -74,8 +76,25 @@ export default function Page() {
 
   const match = (i) =>
     (filter === 'all' || (filter === 'ticked' && i.seen) || (filter === 'unticked' && !i.seen)
-      || (filter === 'award' && i.awards?.length) || (filter === 'queue' && queueTitles.has(i.title.toLowerCase())))
+      || (filter === 'award' && i.awards?.length) || (filter === 'sports' && i.sources?.includes('sports'))
+      || (filter === 'queue' && queueTitles.has(i.title.toLowerCase())))
     && i.title.toLowerCase().includes(search.toLowerCase());
+
+  const renderRow = (i) => (
+    <div className="row" key={i.id}>
+      {data.admin
+        ? <input type="checkbox" style={{ width: 20, height: 20, accentColor: 'var(--accent)' }} checked={i.seen} onChange={(e) => admin({ action: 'tick', id: i.id, seen: e.target.checked })} />
+        : <span style={{ color: i.seen ? 'var(--amber)' : 'var(--dim)', width: 20, textAlign: 'center' }}>{i.seen ? '✓' : '·'}</span>}
+      <span style={{ fontSize: 12, fontWeight: 800, color: 'var(--dim)', width: 40, textAlign: 'right' }}>{i.year}</span>
+      <span style={{ flex: 1, fontSize: 14, fontWeight: i.seen ? 400 : 600 }} className={i.seen ? 'seen' : ''}>
+        {i.title} {i.imdb_rank && <span style={{ fontSize: 10, fontWeight: 800, textTransform: 'uppercase', color: 'var(--dim)' }}>IMDb #{i.imdb_rank}</span>}
+        {i.awards?.map((a) => <span key={a} className="badge award" style={{ marginLeft: 6 }}>★ {a}</span>)}
+      </span>
+      {queueTitles.has(i.title.toLowerCase())
+        ? <span className="badge">In queue</span>
+        : !i.seen && <button className="pill" style={{ fontSize: 12, padding: '2px 10px' }} onClick={() => nominate(i.title, '')}>Nominate</button>}
+    </div>
+  );
 
   return (
     <div>
@@ -99,7 +118,7 @@ export default function Page() {
 
       <main style={{ maxWidth: 768, margin: '0 auto', padding: '16px 16px 40px' }}>
         <nav style={{ display: 'flex', flexWrap: 'wrap', gap: 8, justifyContent: 'center' }}>
-          {[['Add a film', '#add'], ['Seen by decade', '#by-decade'], ["The '80s", '#decade-1980s'], ['The 2020s', '#decade-2020s'], ['The queue', '#queue']].map(([l, h]) => (
+          {[['Add a film', '#add'], ['Seen by decade', '#by-decade'], ["The '80s", '#decade-1980s'], ['The 2020s', '#decade-2020s'], ['Sports', '#sports'], ['The queue', '#queue']].map(([l, h]) => (
             <a key={h} className="pill" href={h} style={{ textDecoration: 'none' }}>{l}</a>))}
           {!data.admin && <button className="pill" onClick={login}>Bryan?</button>}
         </nav>
@@ -145,7 +164,7 @@ export default function Page() {
             <span className="font-display" style={{ fontSize: 30, color: 'var(--dim)' }}>/ {stats.total}</span>
             <span style={{ fontSize: 14, fontWeight: 600 }}>ticked overall · {Math.round(stats.ticked / stats.total * 100)}%</span>
           </div>
-          <p style={{ fontSize: 14, color: 'var(--dim)' }}>Popular canon: {stats.canon}/{stats.canonTotal} ticked · Award winners 1980–2025: {stats.award}/{stats.awardTotal} ticked · IMDb Top 100: {stats.imdb}/{stats.imdbTotal} ticked</p>
+          <p style={{ fontSize: 14, color: 'var(--dim)' }}>Popular canon: {stats.canon}/{stats.canonTotal} ticked · Award winners 1980–2025: {stats.award}/{stats.awardTotal} ticked · IMDb Top 100: {stats.imdb}/{stats.imdbTotal} ticked · Sports: {stats.sports}/{stats.sportsTotal} ticked</p>
           <div className="bar"><i style={{ width: `${stats.ticked / stats.total * 100}%` }} /></div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(150px,1fr))', gap: 8, marginTop: 14 }}>
             {DECADES.map(([key, label]) => {
@@ -158,7 +177,7 @@ export default function Page() {
             })}
           </div>
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginTop: 14, alignItems: 'center' }}>
-            {[['all', `All ${stats.total}`], ['unticked', `Not ticked (${stats.total - stats.ticked})`], ['ticked', `Ticked (${stats.ticked})`], ['award', `Award winners (${stats.awardTotal})`], ['queue', 'In the queue']].map(([k, l]) => (
+            {[['all', `All ${stats.total}`], ['unticked', `Not ticked (${stats.total - stats.ticked})`], ['ticked', `Ticked (${stats.ticked})`], ['award', `Award winners (${stats.awardTotal})`], ['sports', `Sports (${stats.sportsTotal})`], ['queue', 'In the queue']].map(([k, l]) => (
               <button key={k} className={`pill ${filter === k ? 'on' : ''}`} onClick={() => setFilter(k)}>{l}</button>))}
             <input style={{ width: 160, marginLeft: 'auto' }} placeholder="Search titles…" value={search} onChange={(e) => setSearch(e.target.value)} />
           </div>
@@ -179,25 +198,32 @@ export default function Page() {
               <p style={{ fontSize: 14, color: 'var(--dim)' }}>{blurb}</p>
               {shown.length === 0 && <p style={{ color: 'var(--dim)' }}>Nothing matches that filter.</p>}
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(260px,1fr))', columnGap: 20, maxHeight: '60vh', overflowY: 'auto' }}>
-                {shown.map((i) => (
-                  <div className="row" key={i.id}>
-                    {data.admin
-                      ? <input type="checkbox" style={{ width: 20, height: 20, accentColor: 'var(--accent)' }} checked={i.seen} onChange={(e) => admin({ action: 'tick', id: i.id, seen: e.target.checked })} />
-                      : <span style={{ color: i.seen ? 'var(--amber)' : 'var(--dim)', width: 20, textAlign: 'center' }}>{i.seen ? '✓' : '·'}</span>}
-                    <span style={{ fontSize: 12, fontWeight: 800, color: 'var(--dim)', width: 40, textAlign: 'right' }}>{i.year}</span>
-                    <span style={{ flex: 1, fontSize: 14, fontWeight: i.seen ? 400 : 600 }} className={i.seen ? 'seen' : ''}>
-                      {i.title} {i.imdb_rank && <span style={{ fontSize: 10, fontWeight: 800, textTransform: 'uppercase', color: 'var(--dim)' }}>IMDb #{i.imdb_rank}</span>}
-                      {i.awards?.map((a) => <span key={a} className="badge award" style={{ marginLeft: 6 }}>★ {a}</span>)}
-                    </span>
-                    {queueTitles.has(i.title.toLowerCase())
-                      ? <span className="badge">In queue</span>
-                      : !i.seen && <button className="pill" style={{ fontSize: 12, padding: '2px 10px' }} onClick={() => nominate(i.title, '')}>Nominate</button>}
-                  </div>
-                ))}
+                {shown.map(renderRow)}
               </div>
             </details>
           );
         })}
+
+        {(() => {
+          const items = data.checklist.filter((i) => i.sources?.includes('sports'));
+          const shown = items.filter(match);
+          const t = items.filter((i) => i.seen).length;
+          return (
+            <details className="ticket" id="sports" open={filter !== 'all' || Boolean(search)} style={{ marginTop: 16 }}>
+              <summary style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline' }}>
+                <span className="font-display" style={{ fontSize: 36 }}>Sports</span>
+                <span><span className="font-display" style={{ fontSize: 30, color: 'var(--amber)' }}>{t}</span>
+                <span style={{ color: 'var(--dim)' }}> / {items.length} ticked · {items.length ? Math.round(t / items.length * 100) : 0}%</span> <span className="chev">▸</span></span>
+              </summary>
+              <div className="bar" style={{ height: 8, margin: '8px 0' }}><i style={{ width: `${items.length ? t / items.length * 100 : 0}%` }} /></div>
+              <p style={{ fontSize: 14, color: 'var(--dim)' }}>50 of the greatest sports movies of all time, drawn primarily from Rotten Tomatoes' 150 Best Sports Movies list. Same films, same ticks as the decade sections above: check one here and it checks there too.</p>
+              {shown.length === 0 && <p style={{ color: 'var(--dim)' }}>Nothing matches that filter.</p>}
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(260px,1fr))', columnGap: 20, maxHeight: '60vh', overflowY: 'auto' }}>
+                {shown.map(renderRow)}
+              </div>
+            </details>
+          );
+        })()}
 
         <details id="queue" open style={{ marginTop: 40 }}>
           <summary>
