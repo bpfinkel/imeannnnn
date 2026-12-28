@@ -55,3 +55,19 @@ titles added, The Big Lebowski tagged. Final counts at retirement: checklist
 365, ticked 121, Sports 67 (5 ticked), queue 29, votes 19, comments 2.
 Bryan ticks via the admin passcode login on the site (ADMIN_PASSCODE in Vercel
 env vars).
+
+## Series completeness (Dec 28, 2026)
+At Bryan's request, every mainline theatrical entry of any series represented
+on the checklist/queue is now its own checklist row, tagged `series:<slug>`
+in `checklist_items.sources` (`supabase/series.sql`, idempotent, ticks never
+touched). 78 series, 344 tagged rows, 249 titles added (checklist 365 -> 614,
+ticked 140 -> 141 with Monty Python and the Holy Grail, confirmed seen).
+Includes Godfather Part III and Back to the Future II/III. Judgment calls:
+all 25 Eon Bond films; full MCU (39 films through Avengers: Doomsday, 2026)
+and Fox X-Men/Deadpool (13) as series; Star Wars saga + Rogue One/Solo/
+Mandalorian and Grogu; spinoffs where mainline-adjacent (Puss in Boots,
+Hobbs & Shaw, Ocean's Eight, Hobbit, Oz/Wonka prequels, Ghostbusters 2016);
+streaming mainline sequels included (Coming 2 America, Axel F, Happy
+Gilmore 2, Knives Out sequels). Excluded: direct-to-video sequels, remakes
+(Karate Kid 2010, Charlie and the Chocolate Factory), TV movies, non-Eon
+Bond, Alien vs. Predator crossovers, animated Batman.
