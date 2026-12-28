@@ -72,7 +72,7 @@ on conflict (title, year) do update set
     else public.checklist_items.sources || array['series:rocky-creed'] end,
   seen = public.checklist_items.seen or excluded.seen;
 
--- star-wars (12)
+-- star-wars (13)
 insert into public.checklist_items (title, year, sources, seen)
 select title, year, array['series:star-wars'], seen from (values
   ('Star Wars: Episode I - The Phantom Menace', 1999, false),
@@ -86,7 +86,8 @@ select title, year, array['series:star-wars'], seen from (values
   ('Star Wars: Episode VII - The Force Awakens', 2015, false),
   ('Star Wars: Episode VIII - The Last Jedi', 2017, false),
   ('Star Wars: Episode IX - The Rise of Skywalker', 2019, false),
-  ('The Mandalorian and Grogu', 2026, false)
+  ('The Mandalorian and Grogu', 2026, false),
+  ('Star Wars: The Clone Wars', 2008, false)
 ) as v(title, year, seen)
 on conflict (title, year) do update set
   sources = case when 'series:star-wars' = any(public.checklist_items.sources)
@@ -441,14 +442,15 @@ on conflict (title, year) do update set
     else public.checklist_items.sources || array['series:james-bond'] end,
   seen = public.checklist_items.seen or excluded.seen;
 
--- toy-story (5)
+-- toy-story (6)
 insert into public.checklist_items (title, year, sources, seen)
 select title, year, array['series:toy-story'], seen from (values
   ('Toy Story', 1995, false),
   ('Toy Story 2', 1999, false),
   ('Toy Story 3', 2010, false),
   ('Toy Story 4', 2019, false),
-  ('Toy Story 5', 2026, false)
+  ('Toy Story 5', 2026, false),
+  ('Lightyear', 2022, false)
 ) as v(title, year, seen)
 on conflict (title, year) do update set
   sources = case when 'series:toy-story' = any(public.checklist_items.sources)
@@ -540,12 +542,13 @@ on conflict (title, year) do update set
     else public.checklist_items.sources || array['series:american-pie'] end,
   seen = public.checklist_items.seen or excluded.seen;
 
--- meet-the-parents (3)
+-- meet-the-parents (4)
 insert into public.checklist_items (title, year, sources, seen)
 select title, year, array['series:meet-the-parents'], seen from (values
   ('Meet the Parents', 2000, false),
   ('Meet the Fockers', 2004, false),
-  ('Little Fockers', 2010, false)
+  ('Little Fockers', 2010, false),
+  ('Focker In-Law', 2026, false)
 ) as v(title, year, seen)
 on conflict (title, year) do update set
   sources = case when 'series:meet-the-parents' = any(public.checklist_items.sources)
@@ -608,7 +611,7 @@ on conflict (title, year) do update set
     else public.checklist_items.sources || array['series:spider-man-amazing'] end,
   seen = public.checklist_items.seen or excluded.seen;
 
--- lord-of-the-rings (6)
+-- lord-of-the-rings (7)
 insert into public.checklist_items (title, year, sources, seen)
 select title, year, array['series:lord-of-the-rings'], seen from (values
   ('The Hobbit: An Unexpected Journey', 2012, false),
@@ -616,7 +619,8 @@ select title, year, array['series:lord-of-the-rings'], seen from (values
   ('The Hobbit: The Battle of the Five Armies', 2014, false),
   ('The Lord of the Rings: The Fellowship of the Ring', 2001, false),
   ('The Lord of the Rings: The Two Towers', 2002, false),
-  ('The Lord of the Rings: The Return of the King', 2003, false)
+  ('The Lord of the Rings: The Return of the King', 2003, false),
+  ('The Lord of the Rings: The War of the Rohirrim', 2024, false)
 ) as v(title, year, seen)
 on conflict (title, year) do update set
   sources = case when 'series:lord-of-the-rings' = any(public.checklist_items.sources)

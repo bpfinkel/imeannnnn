@@ -60,7 +60,7 @@ env vars).
 At Bryan's request, every mainline theatrical entry of any series represented
 on the checklist/queue is now its own checklist row, tagged `series:<slug>`
 in `checklist_items.sources` (`supabase/series.sql`, idempotent, ticks never
-touched). 78 series, 344 tagged rows, 249 titles added (checklist 365 -> 614,
+touched). 78 series, 348 tagged rows, 253 titles added (checklist 365 -> 618,
 ticked 140 -> 141 with Monty Python and the Holy Grail, confirmed seen).
 Includes Godfather Part III and Back to the Future II/III. Judgment calls:
 all 25 Eon Bond films; full MCU (39 films through Avengers: Doomsday, 2026)
