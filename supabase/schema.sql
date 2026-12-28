@@ -1,4 +1,4 @@
--- IMDB: I Mean, Damn It, Bryan — relational schema + row-level security.
+-- IMDB: I Mean, Damnit, Bryan — relational schema + row-level security.
 -- Apply in the Supabase SQL editor (project IMeanDamnitBryan), then run seed.sql.
 -- Public (anon key): read everything; insert nominations, votes, comments, queue movies.
 -- Admin (Bryan): writes go through the Next.js server with the service-role key,

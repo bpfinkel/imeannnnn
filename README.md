@@ -1,4 +1,4 @@
-# IMDB: I Mean, Damn It, Bryan
+# IMDB: I Mean, Damnit, Bryan
 
 Bryan's 2027 resolution: 52 movies he should have seen, one a week, mostly on planes.
 Public site matching the Muse Space `movies-i-should-see-in-2027` (marquee/ticket design,
@@ -32,10 +32,9 @@ rate limit in the API routes; nominations appear immediately, Bryan deletes as a
 Without env vars the site renders bundled seed data (`lib/seed.json`, generated from the
 Space Dec 28, 2026) in preview mode, so it builds and demos before Supabase is wired.
 
-## Remaining launch steps
-1. Apply `supabase/schema.sql` then `supabase/seed.sql` in the Supabase SQL editor
-   (or via Management API once a personal access token is available).
-2. Set the env vars above in Vercel.
-3. Deploy (push to `main` auto-deploys via the linked Vercel project).
-4. Decide on a custom domain (optional; default `imeannnnn.vercel.app` works).
-5. Circulate the announcement with the site link (draft in project notes).
+## Launch status
+Live Dec 28, 2026 at https://imeannnnn.vercel.app. Schema and seed were applied via the
+Supabase Management API (checklist 307, ticked 121, queue 25, votes 17, comments 2,
+featured: Pulp Fiction), env vars are set in Vercel for production, preview, and
+development, and pushes to `main` auto-deploy. Still open: custom domain (optional)
+and circulating the announcement with the site link.
