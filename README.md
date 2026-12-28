@@ -77,3 +77,20 @@ streaming mainline sequels included (Coming 2 America, Axel F, Happy
 Gilmore 2, Knives Out sequels). Excluded: direct-to-video sequels, remakes
 (Karate Kid 2010, Charlie and the Chocolate Factory), TV movies, non-Eon
 Bond, Alien vs. Predator crossovers, animated Batman.
+
+## Duplicate checking (Dec 28, 2026)
+Nominations are matched against the checklist and queue before insertion
+(`lib/match.js`, shared client + server; `supabase/dedup.sql`). Normalization
+(case, punctuation, articles, numeral/roman sequel markers) plus fuzzy
+scoring with a sequel guard (Godfather never matches Part II). Strong queue
+match becomes a vote ("Already in the queue — your vote counted"); a film
+Bryan has ticked seen is refused with an offer to send him a private note
+(`bryan_notes`, Bryan-only like pitches/comments); an unticked checklist
+film queues under its canonical title/year linked via
+`queue_movies.checklist_item_id`; close-but-uncertain matches get a
+"Did you mean X (year)?" choice with a "No, it's different" escape. The
+server enforces the same logic, so API submissions can't create duplicates.
+Audit merge: "Million dollar babie" folded into Million Dollar Baby;
+"Anchorman" (already seen) moved to a Bryan note; 48 queue entries linked
+to their checklist rows. "Vacation" left unlinked (2015 film vs National
+Lampoon's Vacation ambiguity).

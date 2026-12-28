@@ -1,5 +1,6 @@
 'use client';
 import { useEffect, useMemo, useState } from 'react';
+import { findMatches, normalizeTitle } from '../lib/match';
 
 const DECADES = [
   ['pre-1980', 'Pre-1980', "The classics before his time, mostly IMDb royalty. The Graduate is in there, and yes, he has seen that one."],
@@ -24,6 +25,8 @@ export default function Page() {
   const [form, setForm] = useState({ title: '', year: '', runtime: '', pitch: '', context: 'any', website: '' });
   const [notice, setNotice] = useState('');
   const [openComments, setOpenComments] = useState({});
+  const [pendingMatch, setPendingMatch] = useState(null); // did-you-mean choice
+  const [seenPrompt, setSeenPrompt] = useState(null);     // already-seen film + note offer
   const [commentText, setCommentText] = useState({});
 
   const load = () => fetch('/api/data').then((r) => r.json()).then(setData).catch(() => setNotice("Couldn't load the list. Pull to retry in a moment."));
@@ -50,6 +53,9 @@ export default function Page() {
   const featured = data.queue.find((m) => m.featured && m.status !== 'watched')
     || [...data.queue].filter((m) => m.status !== 'watched').sort((a, b) => b.votes.length - a.votes.length)[0];
   const queueTitles = new Set(data.queue.map((m) => m.title.toLowerCase()));
+  const queuedChecklistIds = new Set(data.queue.map((m) => m.checklist_item_id).filter(Boolean));
+  const inQueue = (i) => queuedChecklistIds.has(i.id)
+    || data.queue.some((m) => normalizeTitle(m.title) === normalizeTitle(i.title) && (!m.year || m.year === i.year));
   const sortedQueue = [...data.queue].sort((a, b) =>
     (b.tier === 'must') - (a.tier === 'must') || b.votes.length - a.votes.length);
 
@@ -65,13 +71,39 @@ export default function Page() {
     setNotice('Add your name first, so Bryan knows who to blame.');
     return null;
   }
-  async function nominate(title, pitch = form.pitch) {
+  async function nominate(title, pitch = form.pitch, opts = {}) {
     const who = ensureName(); if (!who) return;
     if (!title.trim()) return setNotice("Name the movie he hasn't seen.");
+    const year = opts.year ?? (form.year ? Number(form.year) : null);
+    // Instant duplicate check against the list already on screen; the server
+    // runs the same check authoritatively on submit.
+    if (!opts.matchChoice && !opts.confirmDifferent) {
+      const matches = findMatches(title, year, data.checklist, data.queue);
+      const seen = matches.find((m) => m.kind === 'checklist' && m.seen && m.strength === 'strong');
+      if (seen) { setSeenPrompt({ title: seen.title, year: seen.year, pitch, who }); return; }
+      const strong = matches.find((m) => m.strength === 'strong');
+      const uncertain = matches.filter((m) => m.strength === 'uncertain');
+      if (!strong && uncertain.length) {
+        setPendingMatch({ title, pitch, year, who, candidates: uncertain });
+        return;
+      }
+    }
     try {
-      await post('/api/public', { type: 'nominate', name: who, title, pitch, year: form.year ? Number(form.year) : null, website: form.website, fingerprint: fingerprint() });
+      const r = await post('/api/public', { type: 'nominate', name: who, title, pitch, year, website: form.website, fingerprint: fingerprint(), matchChoice: opts.matchChoice, confirmDifferent: opts.confirmDifferent });
+      if (r.needsConfirm) { setPendingMatch({ title, pitch, year, who, candidates: r.candidates }); return; }
+      if (r.seen) { setSeenPrompt({ title: r.matchedTitle, year: r.matchedYear, pitch, who }); return; }
+      setPendingMatch(null); setSeenPrompt(null);
       setForm({ title: '', year: '', runtime: '', pitch: '', context: 'any', website: '' });
-      setNotice(`On the marquee: ${title} is in the queue below.`); load();
+      setNotice(r.message || `On the marquee: ${title} is in the queue below.`); load();
+    } catch (e) { setNotice(e.message); }
+  }
+  async function sendNote() {
+    if (!seenPrompt) return;
+    const body = seenPrompt.pitch?.trim() || `Re: ${seenPrompt.title} — no pitch, just checking.`;
+    try {
+      await post('/api/public', { type: 'note', name: seenPrompt.who, title: seenPrompt.title, body, website: '' });
+      setNotice('Note sent to Bryan.'); setSeenPrompt(null);
+      setForm({ title: '', year: '', runtime: '', pitch: '', context: 'any', website: '' });
     } catch (e) { setNotice(e.message); }
   }
   async function admin(body) { try { await post('/api/admin', body); load(); } catch (e) { setNotice(e.message); } }
@@ -84,7 +116,7 @@ export default function Page() {
   const match = (i) =>
     (filter === 'all' || (filter === 'ticked' && i.seen) || (filter === 'unticked' && !i.seen)
       || (filter === 'award' && i.awards?.length) || (filter === 'sports' && i.sources?.includes('sports'))
-      || (filter === 'queue' && queueTitles.has(i.title.toLowerCase())))
+      || (filter === 'queue' && inQueue(i)))
     && i.title.toLowerCase().includes(search.toLowerCase());
 
   const renderRow = (i) => (
@@ -97,9 +129,9 @@ export default function Page() {
         {i.title} {i.imdb_rank && <span style={{ fontSize: 10, fontWeight: 800, textTransform: 'uppercase', color: 'var(--dim)' }}>IMDb #{i.imdb_rank}</span>}
         {i.awards?.map((a) => <span key={a} className="badge award" style={{ marginLeft: 6 }}>★ {a}</span>)}
       </span>
-      {queueTitles.has(i.title.toLowerCase())
+      {inQueue(i)
         ? <span className="badge">In queue</span>
-        : !i.seen && <button className="pill" style={{ fontSize: 12, padding: '2px 10px' }} onClick={() => nominate(i.title, '')}>Nominate</button>}
+        : !i.seen && <button className="pill" style={{ fontSize: 12, padding: '2px 10px' }} onClick={() => nominate(i.title, '', { year: i.year })}>Nominate</button>}
     </div>
   );
 
@@ -303,6 +335,31 @@ export default function Page() {
         </details>
         {data.demo && <p style={{ fontSize: 12, color: 'var(--dim)', textAlign: 'center' }}>Preview data from the Space — Supabase not connected yet.</p>}
       </main>
+      {(pendingMatch || seenPrompt) && (
+        <div role="dialog" style={{ position: 'fixed', left: 16, right: 16, bottom: notice ? 96 : 16, zIndex: 51, maxWidth: 560, margin: '0 auto', background: 'var(--ticket)', color: 'var(--text)', border: '2px solid var(--amber)', borderRadius: 12, padding: '16px 18px', boxShadow: '0 8px 30px rgba(0,0,0,.35)' }}>
+          {pendingMatch && (<>
+            <p style={{ margin: '0 0 10px', fontWeight: 700 }}>Did you mean one of these? They're already on the list.</p>
+            <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+              {pendingMatch.candidates.map((c) => (
+                <button key={`${c.kind}-${c.id}`} className="pill on"
+                  onClick={() => nominate(pendingMatch.title, pendingMatch.pitch, { year: pendingMatch.year, matchChoice: { kind: c.kind, id: c.id } })}>
+                  {c.title}{c.year ? ` (${c.year})` : ''}{c.seen ? ' — Bryan has seen it' : c.kind === 'queue' ? ' — in the queue' : ''}
+                </button>))}
+              <button className="pill" onClick={() => nominate(pendingMatch.title, pendingMatch.pitch, { year: pendingMatch.year, confirmDifferent: true })}>
+                No, it's different
+              </button>
+              <button className="pill" onClick={() => setPendingMatch(null)}>Cancel</button>
+            </div>
+          </>)}
+          {seenPrompt && (<>
+            <p style={{ margin: '0 0 10px', fontWeight: 700 }}>Bryan's already seen {seenPrompt.title}{seenPrompt.year ? ` (${seenPrompt.year})` : ''}.</p>
+            <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+              <button className="pill on" onClick={sendNote}>Send Bryan a note instead</button>
+              <button className="pill" onClick={() => setSeenPrompt(null)}>Never mind</button>
+            </div>
+          </>)}
+        </div>
+      )}
       {notice && (
         <div role="status" onClick={() => setNotice('')} style={{ position: 'fixed', left: 16, right: 16, bottom: 16, zIndex: 50, maxWidth: 560, margin: '0 auto', background: 'var(--marquee)', color: 'var(--marquee-text)', border: '2px solid var(--amber)', borderRadius: 12, padding: '14px 18px', fontWeight: 700, textAlign: 'center', boxShadow: '0 8px 30px rgba(0,0,0,.35)', cursor: 'pointer' }}>
           {notice}
