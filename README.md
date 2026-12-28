@@ -15,7 +15,13 @@ ref `txnauefxkxhquvmhimby`, us-west-2). No relation to the RSBC Supabase project
 - `nominations`, `votes` (one per browser fingerprint), `comments`, `settings` (goal 52).
 
 ## Permissions
-Row-level security: the public (anon key) can read everything and insert nominations,
+Commentary is Bryan-only (Dec 28, 2026, `supabase/privacy.sql`): nomination pitches,
+comments/notes, and Bryan's verdict note/rating are stripped server-side in
+`/api/data` for non-admin visitors, and the anon key has no read access to them
+at all (no select on `comments`/`nominations`; column-level grants on
+`queue_movies`/`votes`). Public sees titles, years, tiers, nominator/voter names,
+and vote counts, and can still nominate (pitch stored for Bryan), vote, and send
+Bryan a note. Row-level security: the public (anon key) can insert nominations,
 votes, and comments. New queue rows must start unranked/queued (enforced in policy).
 Ticks, tiers, watch context, watched, featured, and deletes are Bryan-only: the server
 uses the service-role key after a passcode login (`ADMIN_PASSCODE`, httpOnly signed

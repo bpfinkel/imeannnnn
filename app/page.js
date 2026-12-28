@@ -135,7 +135,7 @@ export default function Page() {
           <section className="ticket" style={{ marginTop: 24, borderLeft: '8px solid var(--accent)' }}>
             <div className="eyebrow">Tonight's feature</div>
             <div className="font-display" style={{ fontSize: 48 }}>{featured.title} <span style={{ fontSize: 24, color: 'var(--dim)' }}>({featured.year})</span></div>
-            <p style={{ fontStyle: 'italic' }}>“{featured.pitch}”</p>
+            {data.admin && featured.pitch && <p style={{ fontStyle: 'italic' }}>“{featured.pitch}”</p>}
             <p style={{ fontSize: 14, color: 'var(--dim)' }}>{featured.votes.length} {featured.votes.length === 1 ? 'person says' : 'people say'} damnit, Bryan{featured.tier === 'must' ? ' · Must-see in 2027' : ''}</p>
           </section>
         )}
@@ -154,7 +154,7 @@ export default function Page() {
             <label style={{ width: 128, fontSize: 14, fontWeight: 600 }}>Runtime, min (optional)
               <input value={form.runtime} onChange={(e) => setForm({ ...form, runtime: e.target.value })} placeholder="105" inputMode="numeric" /></label>
           </div>
-          <label style={{ fontSize: 14, fontWeight: 600 }}>Why it's a scandal (optional)
+          <label style={{ fontSize: 14, fontWeight: 600 }}>Why it's a scandal (optional, only Bryan sees this)
             <textarea rows={2} value={form.pitch} onChange={(e) => setForm({ ...form, pitch: e.target.value })} placeholder="You quote it weekly. He nods along. He has no idea." /></label>
           <input value={form.website} onChange={(e) => setForm({ ...form, website: e.target.value })} tabIndex={-1} autoComplete="off" style={{ display: 'none' }} aria-hidden="true" />
           <button className="pill on" style={{ padding: '12px 24px', marginTop: 10 }} onClick={() => nominate(form.title)}>Put it on the marquee</button>
@@ -238,14 +238,14 @@ export default function Page() {
             <span className="font-display" style={{ fontSize: 48 }}>The queue</span>
             <span className="font-display" style={{ fontSize: 30, color: 'var(--dim)' }}> ({data.queue.length})</span> <span className="chev">▸</span>
           </summary>
-          <p style={{ fontSize: 14, color: 'var(--dim)' }}>Every film someone has demanded Bryan finally see, ranked by how many people are demanding it.</p>
-          <ol style={{ listStyle: 'none', padding: 0, display: 'grid', gap: 12 }}>
+          <p style={{ fontSize: 14, color: 'var(--dim)' }}>Every film someone has demanded Bryan finally see, ranked by how many people are demanding it. Pitches and notes go to Bryan only.</p>
+          <ol style={{ listStyle: 'none', padding: 0, display: 'grid', gap: 8 }}>
             {sortedQueue.map((m, idx) => (
-              <li className="ticket" key={m.id} style={{ opacity: m.status === 'watched' ? .8 : 1 }}>
-                <div style={{ display: 'flex', gap: 14 }}>
-                  <div className="font-display" style={{ fontSize: 36, color: 'var(--amber)', width: 36, textAlign: 'center' }}>{idx + 1}</div>
+              <li className="ticket" key={m.id} style={{ opacity: m.status === 'watched' ? .8 : 1, padding: '12px 16px' }}>
+                <div style={{ display: 'flex', gap: 12 }}>
+                  <div className="font-display" style={{ fontSize: 28, color: 'var(--amber)', width: 32, textAlign: 'center' }}>{idx + 1}</div>
                   <div style={{ flex: 1 }}>
-                    <div className="font-display" style={{ fontSize: 30 }}>{m.title} {m.year && <span style={{ fontSize: 18, color: 'var(--dim)' }}>({m.year})</span>}
+                    <div className="font-display" style={{ fontSize: 26 }}>{m.title} {m.year && <span style={{ fontSize: 16, color: 'var(--dim)' }}>({m.year})</span>}
                       {m.status === 'watched' && <span style={{ fontSize: 12, fontWeight: 800, color: 'var(--amber)' }}> Seen ✓</span>}</div>
                     <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
                       {m.tier === 'must' && <span className="badge must">Must-see in 2027</span>}
@@ -255,21 +255,24 @@ export default function Page() {
                       {m.watch_context === 'plane' && <span className="badge plane">✈ Plane-friendly</span>}
                       {m.watch_context === 'home' && <span className="badge">Save for home</span>}
                     </div>
-                    {m.pitch && <p style={{ fontStyle: 'italic', fontSize: 15 }}>“{m.pitch}”</p>}
-                    {m.votes.length > 0 && <p style={{ fontSize: 12, color: 'var(--dim)' }}>Demanded by {m.votes.map((v) => v.voter_name).filter(Boolean).join(', ')}</p>}
-                    <button className="pill" onClick={() => setOpenComments({ ...openComments, [m.id]: !openComments[m.id] })}>
-                      {m.comments.length ? `Thoughts (${m.comments.length})` : 'Add your thoughts'}</button>
+                    {data.admin && m.pitch && <p style={{ fontStyle: 'italic', fontSize: 15, margin: '6px 0' }}>“{m.pitch}”</p>}
+                    {data.admin && (m.bryan_rating || m.bryan_note) && (
+                      <p style={{ fontSize: 14, margin: '6px 0' }}>{m.bryan_rating ? `${'★'.repeat(m.bryan_rating)} ` : ''}{m.bryan_note}</p>)}
+                    {m.votes.length > 0 && <p style={{ fontSize: 12, color: 'var(--dim)', margin: '6px 0' }}>Demanded by {m.votes.map((v) => v.voter_name).filter(Boolean).join(', ')}</p>}
+                    <button className="pill" style={{ fontSize: 13, padding: '4px 12px' }} onClick={() => setOpenComments({ ...openComments, [m.id]: !openComments[m.id] })}>
+                      {data.admin ? (m.comments.length ? `Notes (${m.comments.length})` : 'Notes') : 'Add a note for Bryan'}</button>
                     {openComments[m.id] && (
                       <div style={{ borderTop: '1px dashed var(--border)', marginTop: 10, paddingTop: 10 }}>
-                        {m.comments.length === 0 && <p style={{ fontSize: 14, color: 'var(--dim)' }}>No thoughts yet. Someone say something.</p>}
-                        {m.comments.map((c, i) => <p key={i} style={{ fontSize: 14 }}><b>{c.author || 'Anonymous'}</b> {c.body}</p>)}
+                        {data.admin && m.comments.length === 0 && <p style={{ fontSize: 14, color: 'var(--dim)' }}>No notes yet.</p>}
+                        {data.admin && m.comments.map((c, i) => <p key={i} style={{ fontSize: 14 }}><b>{c.author || 'Anonymous'}</b> {c.body}</p>)}
+                        {!data.admin && <p style={{ fontSize: 13, color: 'var(--dim)', marginTop: 0 }}>Only Bryan sees this.</p>}
                         <div style={{ display: 'flex', gap: 8 }}>
-                          <input placeholder="Where should he start? What will he love?" value={commentText[m.id] || ''} onChange={(e) => setCommentText({ ...commentText, [m.id]: e.target.value })} />
+                          <input placeholder={data.admin ? 'Add a note…' : 'Where should he start? What will he love?'} value={commentText[m.id] || ''} onChange={(e) => setCommentText({ ...commentText, [m.id]: e.target.value })} />
                           <button className="pill on" onClick={async () => {
                             const who = ensureName(); if (!who) return;
-                            await post('/api/public', { type: 'comment', name: who, movieId: m.id, body: commentText[m.id], website: '' }).then(() => setNotice('Thought posted.')).catch((e) => setNotice(e.message));
+                            await post('/api/public', { type: 'comment', name: who, movieId: m.id, body: commentText[m.id], website: '' }).then(() => setNotice(data.admin ? 'Note posted.' : 'Note sent to Bryan.')).catch((e) => setNotice(e.message));
                             setCommentText({ ...commentText, [m.id]: '' }); load();
-                          }}>Post</button>
+                          }}>{data.admin ? 'Post' : 'Send'}</button>
                         </div>
                       </div>
                     )}
